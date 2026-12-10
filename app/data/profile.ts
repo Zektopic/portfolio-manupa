@@ -24,6 +24,6 @@ export const profileData = {
   socials: {
     linkedin: "https://linkedin.com/in/manupa-wickramasinghe/",
     github: "https://github.com/manupawickramasinghe",
-    blog: "http://manupawick.blogspot.com/"
+    blog: "https://manupawick.blogspot.com/"
   }
 };

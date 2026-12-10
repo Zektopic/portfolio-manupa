@@ -14,9 +14,9 @@ function useTypewriter(text: string, speed: number = 30) {
   useEffect(() => {
     let index = 0;
     const intervalId = setInterval(() => {
-      setDisplayedText((prev) => prev + text.charAt(index));
-      index++;
-      if (index === text.length) {
+      index += 1;
+      setDisplayedText(text.slice(0, index));
+      if (index >= text.length) {
         clearInterval(intervalId);
       }
     }, speed);
