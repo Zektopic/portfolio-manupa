@@ -124,7 +124,16 @@ export function ExperiencePreviewCard({
       className={`p-5 transition-all duration-300 cursor-pointer ${
         expanded ? styles.cardExpanded : styles.card
       }`}
+      role="button"
+      tabIndex={0}
+      aria-expanded={expanded}
       onClick={() => setExpanded(!expanded)}
+      onKeyDown={(e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          setExpanded((prev) => !prev);
+        }
+      }}
     >
       {/* Header row */}
       <div className="flex items-start justify-between gap-2">

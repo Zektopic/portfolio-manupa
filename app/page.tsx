@@ -6,6 +6,7 @@ import { ThemeProvider, createTheme } from "@mui/material/styles";
 import { IconButton, Popover, Box } from "@mui/material";
 import { Palette, Cloud, Cpu, Briefcase, Linkedin, Github, FileText, Link as LinkIcon, LayoutGrid } from "lucide-react";
 import Link from "next/link";
+import { projectsData } from "./data/projects";
 
 // Predefined color presets for the liquid glass UI
 const colorPresets = [
@@ -67,6 +68,7 @@ export default function LiquidGlassHero() {
         {/* Theme Picker (Material UI) */}
         <Box className="fixed top-6 right-6 md:top-8 md:right-8 z-50">
           <IconButton
+            aria-label="Choose accent color"
             aria-describedby={id}
             onClick={handleClick}
             className="bg-white/40 backdrop-blur-xl border border-white/50 shadow-[0_8px_32px_0_rgba(31,38,135,0.1)] hover:bg-white/60 transition-all duration-300"
@@ -97,9 +99,11 @@ export default function LiquidGlassHero() {
               {colorPresets.map((preset) => (
                 <button
                   key={preset.name}
+                  type="button"
                   onClick={() => { setActiveColor(preset); handleClose(); }}
-                  className="w-10 h-10 rounded-full border-2 border-white shadow-md hover:scale-110 transition-transform focus:outline-none focus:ring-2 focus:ring-offset-2 w-10 h-10 cursor-pointer"
+                  className="w-10 h-10 rounded-full border-2 border-white shadow-md hover:scale-110 transition-transform focus:outline-none focus:ring-2 focus:ring-offset-2 cursor-pointer"
                   style={{ backgroundColor: preset.primary, outlineColor: preset.primary }}
+                  aria-label={`Select ${preset.name} theme`}
                   title={preset.name}
                 />
               ))}
@@ -232,7 +236,7 @@ export default function LiquidGlassHero() {
                 </div>
                 <div className="text-left">
                   <h2 className="text-lg font-semibold text-slate-800">Project Showcase</h2>
-                  <p className="text-sm text-slate-600 font-medium">Browse all 27 projects</p>
+                  <p className="text-sm text-slate-600 font-medium">Browse all {projectsData.length} projects</p>
                 </div>
               </motion.div>
             </Link>
