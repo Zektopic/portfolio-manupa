@@ -1,5 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
-  <rect width="100%" height="100%" fill="#9333ea"/>
-  <text x="50%" y="42%" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="system-ui,sans-serif" font-size="16" font-weight="700">Terraform EC2 Pipeline</text>
-  <text x="50%" y="58%" text-anchor="middle" dominant-baseline="middle" fill="rgba(255,255,255,0.6)" font-family="system-ui,sans-serif" font-size="12">Replace with project screenshot or photo</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" role="img" aria-label="Terraform EC2 Pipeline">
+  <defs>
+    <linearGradient id="bgterraformec2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#120c03"/>
+      <stop offset="1" stop-color="#2f1d05"/>
+    </linearGradient>
+    <radialGradient id="glowterraformec2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff9900" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ff9900" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardterraformec2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="fadeterraformec2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f1d05" stop-opacity="0"/>
+      <stop offset="1" stop-color="#2f1d05" stop-opacity="0.95"/>
+    </linearGradient>
+    <pattern id="dotsterraformec2" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="480" fill="url(#bgterraformec2)"/>
+  <rect width="800" height="480" fill="url(#dotsterraformec2)"/>
+  <circle cx="400" cy="200" r="260" fill="url(#glowterraformec2)" opacity="0.6"/>
+  <rect x="90" y="95" width="330" height="220" rx="12" fill="#0b1020" stroke="#ffffff" stroke-width="1" stroke-opacity="0.16"/>
+  <rect x="90" y="95" width="330" height="28" rx="12" fill="#ffffff" opacity="0.06"/>
+  <circle cx="106" cy="109" r="4.5" fill="#f87171" opacity="0.9"/>
+  <circle cx="120" cy="109" r="4.5" fill="#fbbf24" opacity="0.9"/>
+  <circle cx="134" cy="109" r="4.5" fill="#34d399" opacity="0.9"/>
+  <text x="255" y="109.5" text-anchor="middle" dominant-baseline="central" fill="#94a3b8" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="500">main.tf</text>
+  <text x="108" y="142" dominant-baseline="central" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12.5"><tspan fill="#c084fc">resource </tspan><tspan fill="#fbbf24">&quot;aws_instance&quot;</tspan><tspan fill="#e2e8f0"> &quot;app&quot; {</tspan></text>
+  <text x="108" y="164" dominant-baseline="central" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12.5"><tspan fill="#c084fc">  ami </tspan><tspan fill="#fbbf24">= </tspan><tspan fill="#e2e8f0">var.ami</tspan></text>
+  <text x="108" y="186" dominant-baseline="central" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12.5"><tspan fill="#c084fc">  instance_type </tspan><tspan fill="#fbbf24">= </tspan><tspan fill="#e2e8f0">var.size</tspan></text>
+  <text x="108" y="208" dominant-baseline="central" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12.5"><tspan fill="#c084fc">}</tspan><tspan fill="#fbbf24"></tspan><tspan fill="#e2e8f0"></tspan></text>
+  <text x="108" y="230" dominant-baseline="central" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12.5"><tspan fill="#c084fc">resource </tspan><tspan fill="#fbbf24">&quot;aws_eip&quot;</tspan><tspan fill="#e2e8f0"> &quot;ip&quot; {</tspan></text>
+  <text x="108" y="252" dominant-baseline="central" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12.5"><tspan fill="#c084fc">  instance </tspan><tspan fill="#fbbf24">= </tspan><tspan fill="#e2e8f0">aws_instance.app.id</tspan></text>
+  <text x="108" y="274" dominant-baseline="central" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12.5"><tspan fill="#c084fc">}</tspan><tspan fill="#fbbf24"></tspan><tspan fill="#e2e8f0"></tspan></text>
+  <line x1="435" y1="205" x2="492.8" y2="205" stroke="#fed7aa" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="500,205 491,200.05 491,209.95" fill="#fed7aa"/>
+  <rect x="520" y="115" width="200" height="56" rx="12" fill="#0b1220" stroke="#ff9900" stroke-width="1.5"/>
+  <rect x="532" y="127" width="32" height="32" rx="7" fill="#ff9900"/>
+  <text x="548" y="143" text-anchor="middle" dominant-baseline="central" fill="#111" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" font-weight="900">E</text>
+  <text x="578" y="135" text-anchor="start" dominant-baseline="central" fill="#fff" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="800">EC2</text>
+  <text x="578" y="153" text-anchor="start" dominant-baseline="central" fill="#94a3b8" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="500">instance</text>
+  <rect x="520" y="185" width="200" height="56" rx="12" fill="#0b1220" stroke="#ff9900" stroke-width="1.5"/>
+  <rect x="532" y="197" width="32" height="32" rx="7" fill="#ff9900"/>
+  <text x="548" y="213" text-anchor="middle" dominant-baseline="central" fill="#111" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" font-weight="900">E</text>
+  <text x="578" y="205" text-anchor="start" dominant-baseline="central" fill="#fff" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="800">EIP</text>
+  <text x="578" y="223" text-anchor="start" dominant-baseline="central" fill="#94a3b8" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="500">elastic ip</text>
+  <rect x="520" y="255" width="200" height="56" rx="12" fill="#0b1220" stroke="#ff9900" stroke-width="1.5"/>
+  <rect x="532" y="267" width="32" height="32" rx="7" fill="#ff9900"/>
+  <text x="548" y="283" text-anchor="middle" dominant-baseline="central" fill="#111" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" font-weight="900">R</text>
+  <text x="578" y="275" text-anchor="start" dominant-baseline="central" fill="#fff" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="800">R53</text>
+  <text x="578" y="293" text-anchor="start" dominant-baseline="central" fill="#94a3b8" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="500">dns record</text>
+  <rect x="0" y="330" width="800" height="150" fill="url(#fadeterraformec2)"/>
+  <rect x="40" y="40" width="170" height="28" rx="14" fill="#ff9900" fill-opacity="0.18" stroke="#ff9900" stroke-opacity="0.55"/>
+  <circle cx="54" cy="54" r="3.5" fill="#fed7aa"/>
+  <text x="64" y="54.5" dominant-baseline="central" fill="#fed7aa" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4">TERRAFORM · AWS</text>
+  <text x="400" y="368" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="27" font-weight="800" letter-spacing="-0.3">Terraform EC2 Pipeline</text>
+  <rect x="270.6" y="394" width="86.8" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="314.0" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#fed7aa" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Terraform</text>
+  <rect x="367.4" y="394" width="72.4" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="403.6" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#fed7aa" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Jenkins</text>
+  <rect x="449.8" y="394" width="79.6" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="489.6" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#fed7aa" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Route 53</text>
 </svg>

@@ -1,5 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
-  <rect width="100%" height="100%" fill="#0e7490"/>
-  <text x="50%" y="42%" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="system-ui,sans-serif" font-size="18" font-weight="700">Universal Datalogger</text>
-  <text x="50%" y="58%" text-anchor="middle" dominant-baseline="middle" fill="rgba(255,255,255,0.6)" font-family="system-ui,sans-serif" font-size="12">Replace with project screenshot or photo</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" role="img" aria-label="Universal Datalogger">
+  <defs>
+    <linearGradient id="bguniversaldat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#061522"/>
+      <stop offset="1" stop-color="#0b3045"/>
+    </linearGradient>
+    <radialGradient id="glowuniversaldat" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="carduniversaldat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="fadeuniversaldat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b3045" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0b3045" stop-opacity="0.95"/>
+    </linearGradient>
+    <pattern id="dotsuniversaldat" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="480" fill="url(#bguniversaldat)"/>
+  <rect width="800" height="480" fill="url(#dotsuniversaldat)"/>
+  <circle cx="400" cy="200" r="260" fill="url(#glowuniversaldat)" opacity="0.6"/>
+  <rect x="109.4" y="122" width="61.2" height="26" rx="13" fill="#0b1220" stroke="#06b6d4" stroke-width="1"/>
+  <text x="140" y="135.5" text-anchor="middle" dominant-baseline="central" fill="#a5f3fc" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="600">RS485</text>
+  <line x1="185" y1="135" x2="278.651" y2="185.104" stroke="#a5f3fc" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <polygon points="285,188.5 279.399,179.89 274.729,188.619" fill="#a5f3fc" opacity="0.6"/>
+  <rect x="109.4" y="177" width="61.2" height="26" rx="13" fill="#0b1220" stroke="#06b6d4" stroke-width="1"/>
+  <text x="140" y="190.5" text-anchor="middle" dominant-baseline="central" fill="#a5f3fc" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="600">RS232</text>
+  <line x1="185" y1="190" x2="277.88" y2="203.932" stroke="#a5f3fc" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <polygon points="285,205 276.834,198.77 275.365,208.56" fill="#a5f3fc" opacity="0.6"/>
+  <rect x="116.84" y="232" width="46.32" height="26" rx="13" fill="#0b1220" stroke="#06b6d4" stroke-width="1"/>
+  <text x="140" y="245.5" text-anchor="middle" dominant-baseline="central" fill="#a5f3fc" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="600">CAN</text>
+  <line x1="185" y1="245" x2="277.991" y2="223.147" stroke="#a5f3fc" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <polygon points="285,221.5 275.106,218.74 277.371,228.378" fill="#a5f3fc" opacity="0.6"/>
+  <rect x="295" y="120" width="200" height="170" rx="18" fill="#0f172a" stroke="#06b6d4" stroke-width="2.5"/>
+  <rect x="318" y="140" width="154" height="66" rx="6" fill="#000"/>
+  <text x="330" y="158" text-anchor="start" dominant-baseline="central" fill="#f59e0b" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700">RS485  ok</text>
+  <text x="330" y="178" text-anchor="start" dominant-baseline="central" fill="#f59e0b" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700">CAN    ok</text>
+  <text x="330" y="196" text-anchor="start" dominant-baseline="central" fill="#a5f3fc" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700">SD     log</text>
+  <text x="395" y="245" text-anchor="middle" dominant-baseline="central" fill="#e2e8f0" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="800">ESP32-S3</text>
+  <line x1="505" y1="180" x2="568.749" y2="143.572" stroke="#a5f3fc" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="575,140 564.73,140.167 569.642,148.763" fill="#a5f3fc"/>
+  <path d="M609.6,151.0 h60.8 a17.6,17.6 0 0 0 1.6,-35.2 a24.0,24.0 0 0 0 -44.8,-6.4 a17.6,17.6 0 0 0 -17.6,41.6 z" fill="#ffffff" stroke="#a5f3fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.06"/>
+  <line x1="505" y1="250" x2="568.077" y2="268.022" stroke="#a5f3fc" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="575,270 567.706,262.768 564.986,272.287" fill="#a5f3fc"/>
+  <path d="M590,240 h56 l16,16 v52 h-72 z" fill="#334155" stroke="#e2e8f0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="600" y="248" width="7" height="14" rx="1" fill="#fbbf24"/>
+  <rect x="612" y="248" width="7" height="14" rx="1" fill="#fbbf24"/>
+  <rect x="624" y="248" width="7" height="14" rx="1" fill="#fbbf24"/>
+  <rect x="636" y="248" width="7" height="14" rx="1" fill="#fbbf24"/>
+  <rect x="0" y="330" width="800" height="150" fill="url(#fadeuniversaldat)"/>
+  <rect x="40" y="40" width="223" height="28" rx="14" fill="#06b6d4" fill-opacity="0.18" stroke="#06b6d4" stroke-opacity="0.55"/>
+  <circle cx="54" cy="54" r="3.5" fill="#a5f3fc"/>
+  <text x="64" y="54.5" dominant-baseline="central" fill="#a5f3fc" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4">ESP32-S3 · DATALOGGER</text>
+  <text x="400" y="368" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="27" font-weight="800" letter-spacing="-0.3">Universal Datalogger</text>
+  <rect x="258.2" y="394" width="58.0" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="287.2" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#a5f3fc" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">RS485</text>
+  <rect x="326.2" y="394" width="58.0" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="355.2" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#a5f3fc" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">RS232</text>
+  <rect x="394.2" y="394" width="43.6" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="416.0" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#a5f3fc" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">CAN</text>
+  <rect x="447.8" y="394" width="94.0" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="494.8" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#a5f3fc" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">SD + cloud</text>
 </svg>

@@ -1,5 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
-  <rect width="100%" height="100%" fill="#0369a1"/>
-  <text x="50%" y="42%" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="system-ui,sans-serif" font-size="18" font-weight="700">DevOps Architecture</text>
-  <text x="50%" y="58%" text-anchor="middle" dominant-baseline="middle" fill="rgba(255,255,255,0.6)" font-family="system-ui,sans-serif" font-size="12">Replace with project screenshot or photo</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" role="img" aria-label="DevOps Architecture">
+  <defs>
+    <linearGradient id="bgdevopsarchit" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07122b"/>
+      <stop offset="1" stop-color="#0c2a5e"/>
+    </linearGradient>
+    <radialGradient id="glowdevopsarchit" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="carddevopsarchit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="fadedevopsarchit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c2a5e" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0c2a5e" stop-opacity="0.95"/>
+    </linearGradient>
+    <pattern id="dotsdevopsarchit" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="480" fill="url(#bgdevopsarchit)"/>
+  <rect width="800" height="480" fill="url(#dotsdevopsarchit)"/>
+  <circle cx="400" cy="200" r="260" fill="url(#glowdevopsarchit)" opacity="0.6"/>
+  <rect x="74" y="135" width="92" height="92" rx="20" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" fill-opacity="0.06"/>
+  <text x="120" y="170" text-anchor="middle" dominant-baseline="central" fill="#93c5fd" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" font-weight="800">&lt;/&gt;</text>
+  <text x="120" y="210" text-anchor="middle" dominant-baseline="central" fill="#e2e8f0" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="600">code</text>
+  <line x1="172" y1="181" x2="200.8" y2="181" stroke="#22d3ee" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="208,181 199,176.05 199,185.95" fill="#22d3ee"/>
+  <rect x="214" y="135" width="92" height="92" rx="20" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" fill-opacity="0.06"/>
+  <polygon points="279.8,167.182 279.8,172.818 275.885,174.079 274.116,178.348 275.994,182.008 272.008,185.994 268.348,184.116 264.079,185.885 262.818,189.8 257.182,189.8 255.921,185.885 251.652,184.116 247.992,185.994 244.006,182.008 245.884,178.348 244.115,174.079 240.2,172.818 240.2,167.182 244.115,165.921 245.884,161.652 244.006,157.992 247.992,154.006 251.652,155.884 255.921,154.115 257.182,150.2 262.818,150.2 264.079,154.115 268.348,155.884 272.008,154.006 275.994,157.992 274.116,161.652 275.885,165.921" fill="#93c5fd"/>
+  <circle cx="260" cy="170" r="11" fill="#0c2a5e"/>
+  <text x="260" y="210" text-anchor="middle" dominant-baseline="central" fill="#e2e8f0" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="600">build</text>
+  <line x1="312" y1="181" x2="340.8" y2="181" stroke="#22d3ee" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="348,181 339,176.05 339,185.95" fill="#22d3ee"/>
+  <rect x="354" y="135" width="92" height="92" rx="20" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" fill-opacity="0.06"/>
+  <path d="M382.4,171.6 L395.2,184.4 L419.2,157.2" fill="none" stroke="#93c5fd" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="210" text-anchor="middle" dominant-baseline="central" fill="#e2e8f0" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="600">test</text>
+  <line x1="452" y1="181" x2="480.8" y2="181" stroke="#22d3ee" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="488,181 479,176.05 479,185.95" fill="#22d3ee"/>
+  <rect x="494" y="135" width="92" height="92" rx="20" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" fill-opacity="0.06"/>
+  <rect x="518" y="154" width="44" height="32" rx="4" fill="none" stroke="#93c5fd" stroke-width="3"/>
+  <line x1="527" y1="161" x2="527" y2="179" stroke="#93c5fd" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="536" y1="161" x2="536" y2="179" stroke="#93c5fd" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="545" y1="161" x2="545" y2="179" stroke="#93c5fd" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="554" y1="161" x2="554" y2="179" stroke="#93c5fd" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="540" y="210" text-anchor="middle" dominant-baseline="central" fill="#e2e8f0" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="600">image</text>
+  <line x1="592" y1="181" x2="620.8" y2="181" stroke="#22d3ee" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="628,181 619,176.05 619,185.95" fill="#22d3ee"/>
+  <rect x="634" y="135" width="92" height="92" rx="20" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" fill-opacity="0.06"/>
+  <path d="M661.8,183.6 h36.5 a10.6,10.6 0 0 0 1.0,-21.1 a14.4,14.4 0 0 0 -26.9,-3.8 a10.6,10.6 0 0 0 -10.6,25.0 z" fill="#ffffff" stroke="#93c5fd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.06"/>
+  <text x="680" y="210" text-anchor="middle" dominant-baseline="central" fill="#e2e8f0" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="600">deploy</text>
+  <path d="M120,250 C120,305 680,305 680,250" fill="none" stroke="#93c5fd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" stroke-dasharray="4 8"/>
+  <text x="400" y="296" text-anchor="middle" dominant-baseline="central" fill="#94a3b8" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="500">automated on every push</text>
+  <rect x="0" y="330" width="800" height="150" fill="url(#fadedevopsarchit)"/>
+  <rect x="40" y="40" width="89" height="28" rx="14" fill="#3b82f6" fill-opacity="0.18" stroke="#3b82f6" stroke-opacity="0.55"/>
+  <circle cx="54" cy="54" r="3.5" fill="#93c5fd"/>
+  <text x="64" y="54.5" dominant-baseline="central" fill="#93c5fd" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4">DEVOPS</text>
+  <text x="400" y="368" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="27" font-weight="800" letter-spacing="-0.3">DevOps Architecture</text>
+  <rect x="225.8" y="394" width="122.8" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="287.2" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#93c5fd" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">GitHub Actions</text>
+  <rect x="358.6" y="394" width="65.2" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="391.2" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#93c5fd" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Docker</text>
+  <rect x="433.8" y="394" width="43.6" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="455.6" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#93c5fd" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">AWS</text>
+  <rect x="487.4" y="394" width="86.8" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="530.8" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#93c5fd" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Terraform</text>
 </svg>
