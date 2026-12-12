@@ -6,14 +6,18 @@ export const experienceData = [
     logo: "/logos/sitecore.svg",
     position: "Cloud Infrastructure Engineer",
     type: "Full-time",
-    duration: "Feb 2025 - Present · 1 yr 3 mos",
+    duration: "Feb 2025 - Present · 1 yr 11 mos",
     location: "Sri Lanka · Remote",
-    summary: "Managing and scaling cloud infrastructure on Microsoft Azure using Terraform, Kubernetes, and modern IaC practices for a global digital experience platform.",
+    summary: "Operating 65+ production AKS clusters for Sitecore's global estate with Terraform, Flux, and GitOps — upgrades, observability, automation, and cost control.",
     domains: ["cloud"] as ("cloud" | "embedded" | "business")[],
     techStack: [
       { name: "Terraform", logo: "https://cdn.simpleicons.org/terraform" },
       { name: "Microsoft Azure", logo: "https://cdn.simpleicons.org/microsoftazure" },
       { name: "Kubernetes", logo: "https://cdn.simpleicons.org/kubernetes" },
+      { name: "Flux CD", logo: "https://cdn.simpleicons.org/flux" },
+      { name: "Ansible", logo: "https://cdn.simpleicons.org/ansible" },
+      { name: "Prometheus", logo: "https://cdn.simpleicons.org/prometheus" },
+      { name: "Grafana", logo: "https://cdn.simpleicons.org/grafana" },
       { name: "Docker", logo: "https://cdn.simpleicons.org/docker" },
       { name: "Linux", logo: "https://cdn.simpleicons.org/linux" },
     ],
@@ -21,6 +25,14 @@ export const experienceData = [
       "/images/experience/sitecore-1.svg",
       "/images/experience/sitecore-2.svg",
       "/images/experience/sitecore-3.svg",
+    ],
+    description: [
+      "Managing the global deployment and lifecycle of 65+ production AKS clusters (40 → 120 nodes, 1,000+ pods) with Terraform Cloud and Ansible.",
+      "Led zero-downtime rolling upgrades across the fleet: AKS 1.31 → 1.33 with Flux 2.6 (2025) and AKS 1.33 → 1.34 with Flux 2.7 (2026).",
+      "Built a Quota Prediction AI agent that blends time-series forecasting with LLM reasoning against the Azure Quota API.",
+      "Authored custom Prometheus exporters and Grafana dashboards, with alerting integrated into Opsgenie and Microsoft Teams.",
+      "Built custom DaemonSets for AKS network tuning, and set up workload identity using Azure Federated Credentials.",
+      "Automated orphaned-resource detection that raises JIRA tickets with cost impact, and migrated legacy Azure resources into Terraform state."
     ],
     skills: ["Terraform", "Microsoft Azure", "+12 skills"]
   },
@@ -31,7 +43,7 @@ export const experienceData = [
     logo: "/logos/igt1.svg",
     position: "Cloud Infrastructure Engineer",
     type: "Full-time",
-    duration: "Feb 2025 - Present · 1 yr 3 mos",
+    duration: "Feb 2025 - Present · 1 yr 11 mos",
     location: "Colombo, Western Province, Sri Lanka · Hybrid",
     summary: "Building and maintaining hybrid cloud infrastructure, managing deployments, and ensuring high availability for enterprise systems.",
     domains: ["cloud"] as ("cloud" | "embedded" | "business")[],
@@ -55,7 +67,7 @@ export const experienceData = [
     logo: "/logos/mirai.svg",
     position: "Co-Founder",
     type: "Self-employed",
-    duration: "Nov 2025 - Present · 6 mos",
+    duration: "Nov 2025 - Present · 1 yr 2 mos",
     location: "Western Province, Sri Lanka",
     summary: "Co-founded an electronics store serving makers, students, and engineers in Sri Lanka, with an online web store for sales and order management.",
     domains: ["business"] as ("cloud" | "embedded" | "business")[],
@@ -173,7 +185,10 @@ export const experienceData = [
           "Managed containerized instances in GitHub Registry and AWS ECR, testing product deployment feasibility on EKS and clusters.",
           "Automated Docker Build Processes using GitHub Actions.",
           "Implemented SecOps practices, increasing security and reducing attack areas.",
-          "Reduced user interactions by 80% and cut deployment times to 20–30 minutes through pipeline automation."
+          "Reduced user interactions by 80% and cut deployment times to 20–30 minutes through pipeline automation.",
+          "Designed the Govi.ai Jenkins CI/CD pipeline, making development cycles about 20% faster, with Terraform provisioning EC2 instances in under 5 minutes.",
+          "Containerised the backend, frontend, database, and MQTT broker and deployed them on Kubernetes, cutting infrastructure cost by about 30%.",
+          "Automated production backups."
         ],
         skills: ["Terraform", "DevOps", "+13 skills"]
       },
@@ -241,7 +256,8 @@ export const experienceData = [
     description: [
       "Developed an ESP32-based IoT datalogger using ESP-IDF 4.4 with MQTT, OTA, RTC, SPIFFS, RS485, and CAN for BMS data transmission.",
       "Decrypted RS485 communication for a specific BMS brand.",
-      "Designed and 3D-printed enclosures for various dataloggers."
+      "Designed and 3D-printed enclosures for various dataloggers.",
+      "Contributed to the Vega AI self-driving car team, working with the CARLA simulator and Docker."
     ],
     skills: ["C++", "STM32", "+13 skills"]
   },

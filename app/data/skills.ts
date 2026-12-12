@@ -26,5 +26,22 @@ export const skillsData = [
   { name: "UART", endorsements: 0 },
   { name: "I2C", endorsements: 0 },
   { name: "ADC", endorsements: 0 },
-  { name: "RS485", endorsements: 0 }
+  { name: "RS485", endorsements: 0 },
+  { name: "Flux CD", endorsements: 0 },
+  { name: "Helm", endorsements: 0 },
+  { name: "Argo CD", endorsements: 0 },
+  { name: "Prometheus", endorsements: 0 },
+  { name: "Grafana", endorsements: 0 },
+  { name: "Azure Monitor", endorsements: 0 },
+  { name: "Opsgenie", endorsements: 0 },
+  { name: "Oracle Cloud", endorsements: 0 },
+  { name: "Go (Programming Language)", endorsements: 0 },
+  { name: "Bash", endorsements: 0 },
+  { name: "PowerShell", endorsements: 0 },
+  { name: "JavaScript", endorsements: 0 },
+  { name: "STM32", endorsements: 0 },
+  { name: "ESP-IDF", endorsements: 0 },
+  { name: "Buildroot", endorsements: 0 },
+  { name: "CAN Bus", endorsements: 0 },
+  { name: "MQTT", endorsements: 0 }
 ];
