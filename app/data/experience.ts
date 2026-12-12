@@ -8,7 +8,7 @@ export const experienceData = [
     type: "Full-time",
     duration: "Feb 2025 - Present · 1 yr 11 mos",
     location: "Sri Lanka · Remote",
-    summary: "Operating 65+ production AKS clusters for Sitecore's global estate with Terraform, Flux, and GitOps — upgrades, observability, automation, and cost control.",
+    summary: "Operating 65+ production AKS clusters for Sitecore's global estate with Terraform, Flux, and GitOps, and leading infrastructure security work for the cloud infra team: Wiz scanning, CVE patching, and CAB-approved rollouts.",
     domains: ["cloud"] as ("cloud" | "embedded" | "business")[],
     techStack: [
       { name: "Terraform", logo: "https://cdn.simpleicons.org/terraform" },
@@ -18,6 +18,7 @@ export const experienceData = [
       { name: "Ansible", logo: "https://cdn.simpleicons.org/ansible" },
       { name: "Prometheus", logo: "https://cdn.simpleicons.org/prometheus" },
       { name: "Grafana", logo: "https://cdn.simpleicons.org/grafana" },
+      { name: "Rust", logo: "https://cdn.simpleicons.org/rust" },
       { name: "Docker", logo: "https://cdn.simpleicons.org/docker" },
       { name: "Linux", logo: "https://cdn.simpleicons.org/linux" },
     ],
@@ -27,6 +28,10 @@ export const experienceData = [
       "/images/experience/sitecore-3.svg",
     ],
     description: [
+      "The cloud infra team's go-to engineer for infrastructure security, deploying Wiz scanners and migrating infrastructure services to WizOS.",
+      "Drove remediation for the wave of recent CVEs: patched AKS node pools, kernels, servers, and VMs, and planned and ran the CAB approvals to ship each change.",
+      "Work closely with the security team, advising on infrastructure security decisions.",
+      "Ported the quota exporter to Rust, cutting memory use by 82% and nearly doubling scan speed.",
       "Managing the global deployment and lifecycle of 65+ production AKS clusters (40 → 120 nodes, 1,000+ pods) with Terraform Cloud and Ansible.",
       "Led zero-downtime rolling upgrades across the fleet: AKS 1.31 → 1.33 with Flux 2.6 (2025) and AKS 1.33 → 1.34 with Flux 2.7 (2026).",
       "Built a Quota Prediction AI agent that blends time-series forecasting with LLM reasoning against the Azure Quota API.",

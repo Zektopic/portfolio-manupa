@@ -72,6 +72,22 @@ export const projectsData: {
     images: ["/images/projects/unified-prometheus-exporters.svg"]
   },
   {
+    title: "Quota Exporter — Rust Rewrite",
+    duration: "2026",
+    associatedWith: "Sitecore",
+    description: "Ported the Azure quota exporter to Rust, cutting memory use by 82% and nearly doubling scan speed.",
+    skills: ["Rust", "Prometheus", "Azure", "Performance"],
+    images: ["/images/projects/quota-exporter-rust.svg"]
+  },
+  {
+    title: "Infrastructure Security — Wiz Rollout & CVE Remediation",
+    duration: "2026",
+    associatedWith: "Sitecore",
+    description: "Deploying Wiz scanners and migrating infrastructure services to WizOS. Led patching of AKS node pools, kernels, servers and VMs for a wave of recent CVEs, planning and running the CAB approvals for each change and advising the security team on infrastructure security decisions.",
+    skills: ["Wiz", "Vulnerability Management", "Azure AKS", "Linux", "Change Management"],
+    images: ["/images/projects/infra-security-wiz.svg"]
+  },
+  {
     title: "IaC with Terraform — Azure Infrastructure & Migration",
     duration: "2025 - Present",
     associatedWith: "Sitecore",
@@ -82,13 +98,13 @@ export const projectsData: {
   {
     title: "KubeSage — AI SRE & FinOps Agent for Kubernetes",
     duration: "Oct 2026 - Present",
-    description: "An AI SRE team for Kubernetes. Allocates cluster cost by namespace, workload and team; right-sizes workloads from 30 days of usage, adds proactive KEDA autoscaling and picks cheaper node SKUs; and diagnoses live incidents with small-model sub-agents and a larger reasoning model. Every fix ships as a reviewable git commit, and a cost-aware router meters each model call. Deployable with Helm, Argo CD or Flux.",
+    description: "An AI SRE team for Kubernetes. Allocates cluster cost by namespace, workload and team; right-sizes workloads from 30 days of usage, adds proactive KEDA autoscaling and picks cheaper node SKUs; and diagnoses live incidents with small-model sub-agents and a larger reasoning model. Every fix ships as a reviewable git commit, and a cost-aware router meters each model call. Deployable with Helm, Argo CD or Flux. Built for the Meta Global AI Developer Hackathon.",
     skills: ["Python", "Kubernetes", "KEDA", "Agentic AI", "LLM", "Helm", "FinOps"],
     images: ["/images/projects/kubesage.svg"],
     link: "https://github.com/manupawickramasinghe/kubesage"
   },
   {
-    title: "XDNA1 NPU Suite for Ubuntu",
+    title: "XDNA1 NPU Suite — Ubuntu Support for AMD Ryzen AI NPUs",
     duration: "Oct 2026 - Present",
     description: "Tooling for the first-generation AMD XDNA NPU (Ryzen 8000G) on Ubuntu: a C++ telemetry header, an NPU panel for btop, a Rust TUI monitor, a staged XRT installer, and a daemon that runs face-embedding models on the NPU for Frigate (ArcFace at 127 ms p50). Passed a 10-minute burn test with 6.3M runs and zero errors on a Ryzen 5 8600G.",
     skills: ["Rust", "C++", "Linux", "AMD XDNA", "XRT", "Edge AI"],
@@ -106,7 +122,7 @@ export const projectsData: {
   {
     title: "Android RTSP CCTV App",
     duration: "Jan 2026 - Present",
-    description: "Open-source Kotlin app that turns a spare Android phone into a private, standards-based security camera. Runs an RTSP server with hardware-accelerated H.264, H.265/HEVC and AV1, a web dashboard and HTTP API, on-device motion and person/animal detection with MediaPipe, and adaptive quality when the phone runs hot or low on battery. Works with VLC, OBS, Frigate, Home Assistant and any NVR — no cloud, no account. Released as v1.1.x on GitHub.",
+    description: "Open-source Kotlin app that turns a spare Android phone into a private, standards-based security camera. Runs an RTSP server with hardware-accelerated H.264, H.265/HEVC and AV1, a web dashboard and HTTP API, on-device motion and person/animal detection with MediaPipe, and adaptive quality when the phone runs hot or low on battery. Works with VLC, OBS, Frigate, Home Assistant and any NVR — no cloud, no account. Released as v1.1.x, with 20 stars on GitHub.",
     skills: ["Kotlin", "Android", "RTSP", "MediaPipe", "Computer Vision", "Networking"],
     images: ["/images/projects/android-cctv-app.svg"],
     link: "https://github.com/Zektopic/RSTP-CCTV-App"
@@ -120,6 +136,12 @@ export const projectsData: {
     link: "https://github.com/Zektopic/zekals-android"
   },
   {
+    title: "Sensyte ESM",
+    description: "Firmware and tooling for Sensyte ESM devices: ESP-IDF firmware for the ESP32-S3, a config access-point web UI, and an OTA update server on Cloudflare Pages with a browser USB flasher that provisions and recovers boards with no toolchain.",
+    skills: ["ESP32-S3", "ESP-IDF", "OTA", "Web Serial", "Cloudflare Pages"],
+    images: ["/images/projects/sensyte-esm.svg"]
+  },
+  {
     title: "BlueAudio Puck — ESP32 Bluetooth Audio Receiver",
     duration: "Aug 2026",
     description: "Pocket-sized receiver that turns wired headphones wireless. An ESP32 runs as an A2DP sink with SBC decode, a five-band parametric EQ and AVRCP control, and outputs I²S audio to a PCM5102A DAC and headphone amp. Includes an OLED status screen, Li-po battery gauge, frequency scaling and deep sleep on idle. Built on ESP-IDF v5.5.",
@@ -128,10 +150,10 @@ export const projectsData: {
     link: "https://github.com/Zektopic/esp32-blue-audio-puck"
   },
   {
-    title: "Luckfox Pico Max + ESP32-C6 Wi-Fi Co-processor",
-    duration: "Oct 2026",
-    description: "Turned an ESP32-C6 SuperMini into an ESP-Hosted-Linux Wi-Fi/BLE co-processor over SDIO for a Luckfox Pico Max (RV1106), giving the board a native wlan0 interface. Covers co-processor firmware, wiring, device tree, kernel module and a watchdog boot service; soak-tested for nearly two hours with zero Wi-Fi drops.",
-    skills: ["Embedded Linux", "ESP32-C6", "SDIO", "Device Tree", "ESP-Hosted"],
+    title: "Luckfox Pico Max — NPU Edge Camera & ESP32-C6 Wi-Fi",
+    duration: "Oct 2026 - Present",
+    description: "Edge camera platform on the Luckfox Pico Max (RV1106). Benchmarked its NPU with RKNN (YOLOv5 at 640 in 81 ms) alongside the hardware H.264/H.265 encoder (1296p at 39 fps). Turned an ESP32-C6 SuperMini into an ESP-Hosted-Linux Wi-Fi/BLE co-processor over SDIO, giving the board a native wlan0, with firmware, device tree, kernel module and a watchdog boot service; soak-tested for nearly two hours with zero Wi-Fi drops.",
+    skills: ["Embedded Linux", "RKNN", "NPU", "ESP32-C6", "SDIO", "Device Tree"],
     images: ["/images/projects/luckfox-esp-hosted.svg"],
     link: "https://github.com/Zektopic/luckfox-esp-hosted"
   },
@@ -193,7 +215,7 @@ export const projectsData: {
   {
     title: "ESP32-H2 Supermini KiCad Library & Zigbee Sensor Board",
     duration: "Feb 2025 - Mar 2025",
-    description: "KiCad symbol, footprint and 3D-model library for the ESP32-H2 Supermini module (Thread, Zigbee and Matter), plus a universal low-power Zigbee sensor board built on it in KiCad 9.",
+    description: "KiCad symbol, footprint and 3D-model library for the ESP32-H2 Supermini module (Thread, Zigbee and Matter), with 25 stars on GitHub, plus a universal low-power Zigbee sensor board built on it in KiCad 9.",
     skills: ["KiCAD", "PCB Design", "ESP32-H2", "Zigbee", "Open Source Hardware"],
     images: ["/images/projects/esp32-h2-supermini-kicad.svg"],
     link: "https://github.com/Zektopic/esp32-h2-supermini-kicad"

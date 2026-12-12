@@ -43,5 +43,7 @@ export const skillsData = [
   { name: "ESP-IDF", endorsements: 0 },
   { name: "Buildroot", endorsements: 0 },
   { name: "CAN Bus", endorsements: 0 },
-  { name: "MQTT", endorsements: 0 }
+  { name: "MQTT", endorsements: 0 },
+  { name: "Wiz", endorsements: 0 },
+  { name: "Vulnerability Management", endorsements: 0 }
 ];
