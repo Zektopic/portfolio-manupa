@@ -1,10 +1,10 @@
 "use client";
 
 import { useState } from "react";
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import { ThemeProvider, createTheme } from "@mui/material/styles";
 import { IconButton, Popover, Box } from "@mui/material";
-import { Palette, Cloud, Cpu, Briefcase, Linkedin, Github, FileText, Link as LinkIcon, LayoutGrid } from "lucide-react";
+import { Palette, Cloud, Cpu, Briefcase, Linkedin, Github, FileText, Link as LinkIcon, LayoutGrid, ArrowRight } from "lucide-react";
 import Link from "next/link";
 import { projectsData } from "./data/projects";
 
@@ -19,6 +19,7 @@ const colorPresets = [
 export default function LiquidGlassHero() {
   const [activeColor, setActiveColor] = useState(colorPresets[0]);
   const [anchorEl, setAnchorEl] = useState<HTMLButtonElement | null>(null);
+  const reduced = useReducedMotion() ?? false;
 
   const handleClick = (event: React.MouseEvent<HTMLButtonElement>) => {
     setAnchorEl(event.currentTarget);
@@ -113,9 +114,9 @@ export default function LiquidGlassHero() {
 
         {/* Main Content (Liquid Glass Panel) */}
         <motion.div
-          initial={{ opacity: 0, y: 40 }}
+          initial={reduced ? false : { opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1, type: "spring", bounce: 0.4 }}
+          transition={{ duration: 0.5, ease: "easeOut" }}
           className="relative z-10 w-full max-w-5xl p-6 sm:p-10 md:p-20 mt-16 md:mt-0 rounded-[2rem] md:rounded-[3rem] border border-white/60 overflow-hidden"
           style={{
             background: "linear-gradient(135deg, rgba(255, 255, 255, 0.6) 0%, rgba(255, 255, 255, 0.2) 100%)",
@@ -130,9 +131,9 @@ export default function LiquidGlassHero() {
           <div className="text-center space-y-6 relative z-10 flex flex-col items-center">
             {/* Profile Avatar Placeholder */}
             <motion.div
-              initial={{ scale: 0, opacity: 0 }}
+              initial={reduced ? false : { scale: 0.9, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
-              transition={{ delay: 0.1, duration: 0.8, type: "spring", stiffness: 100 }}
+              transition={{ delay: 0.05, duration: 0.4 }}
               className="relative w-32 h-32 md:w-40 md:h-40 rounded-full border-4 border-white/60 shadow-xl overflow-hidden mb-2 bg-slate-200/50 backdrop-blur-sm flex items-center justify-center group"
             >
               <img src="/profile-pic.jpg" alt="Manupa Wickramasinghe" className="w-full h-full object-cover" />
@@ -145,9 +146,9 @@ export default function LiquidGlassHero() {
             </motion.div>
 
             <motion.div
-              initial={{ scale: 0.9, opacity: 0 }}
+              initial={reduced ? false : { scale: 0.95, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
-              transition={{ delay: 0.2, duration: 0.8 }}
+              transition={{ delay: 0.1, duration: 0.4 }}
               className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/50 bg-white/40 backdrop-blur-md text-sm font-medium text-slate-600 shadow-sm"
             >
               <span className="w-2 h-2 rounded-full animate-pulse" style={{ backgroundColor: activeColor.primary }}></span>
@@ -156,29 +157,65 @@ export default function LiquidGlassHero() {
 
             <motion.h1
               className="text-4xl sm:text-5xl md:text-7xl font-light tracking-tight text-slate-800 break-words max-w-full text-center"
-              initial={{ opacity: 0, y: 20 }}
+              initial={reduced ? false : { opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.3, duration: 1 }}
+              transition={{ delay: 0.1, duration: 0.5 }}
             >
               <Link href="/about-me" className="cursor-default no-underline text-inherit">
                 Manupa <span className="font-semibold transition-colors duration-1000 block sm:inline" style={{ color: activeColor.primary }}>Wickramasinghe</span>
               </Link>
             </motion.h1>
             <motion.p
-              className="text-lg md:text-2xl text-slate-600 max-w-2xl mx-auto font-light leading-relaxed mb-8"
-              initial={{ opacity: 0, y: 20 }}
+              className="text-xl md:text-2xl font-semibold tracking-tight text-slate-800"
+              initial={reduced ? false : { opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.5, duration: 1 }}
+              transition={{ delay: 0.15, duration: 0.5 }}
             >
-              Select an environment below to explore different facets of my technical expertise and background.
+              Cloud Infrastructure Engineer · Kubernetes, Azure &amp; infrastructure security
             </motion.p>
+            <motion.p
+              className="text-base md:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed"
+              initial={reduced ? false : { opacity: 0, y: 12 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.2, duration: 0.5 }}
+            >
+              At Sitecore I help operate 65+ production AKS clusters with Terraform, Flux and GitOps, and lead the cloud
+              team&rsquo;s infrastructure security work. I build the tooling around it in Rust, Go and Python, and
+              design firmware and circuit boards on the side.
+            </motion.p>
+
+            {/* Primary calls to action */}
+            <motion.div
+              initial={reduced ? false : { opacity: 0, y: 12 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.25, duration: 0.5 }}
+              className="flex flex-wrap items-center justify-center gap-3 pt-2"
+            >
+              <Link
+                href="/cloud"
+                className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-white shadow-lg transition-transform motion-safe:hover:-translate-y-0.5"
+                style={{ backgroundColor: activeColor.primary }}
+              >
+                See my cloud work
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+              <Link
+                href="https://www.linkedin.com/in/manupa-wickramasinghe/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border border-white/70 bg-white/70 px-6 py-3 text-sm font-semibold text-slate-700 shadow-sm backdrop-blur-md transition-colors hover:bg-white"
+              >
+                <Linkedin className="w-4 h-4" />
+                Contact me on LinkedIn
+              </Link>
+            </motion.div>
 
             {/* Social Links Row */}
             <motion.div 
-               initial={{ opacity: 0, y: 20 }}
+               initial={reduced ? false : { opacity: 0, y: 12 }}
                animate={{ opacity: 1, y: 0 }}
-               transition={{ delay: 0.6, duration: 0.8 }}
-               className="flex items-center justify-center gap-4 mt-6"
+               transition={{ delay: 0.3, duration: 0.5 }}
+               className="flex items-center justify-center gap-4 mt-2"
             >
               <SocialButton href="https://www.linkedin.com/in/manupa-wickramasinghe/" icon={<Linkedin className="w-5 h-5" />} color={activeColor.primary} ariaLabel="LinkedIn" />
               <SocialButton href="https://github.com/manupawickramasinghe" icon={<Github className="w-5 h-5" />} color={activeColor.primary} ariaLabel="GitHub" />
@@ -192,17 +229,17 @@ export default function LiquidGlassHero() {
               href="/cloud"
               icon={<Cloud className="w-8 h-8" />}
               title="Cloud"
-              description="Scalable infrastructure & DevOps"
+              description="Kubernetes fleets, IaC, GitOps & infra security"
               color={activeColor.primary}
-              delay={0.6}
+              delay={0.3}
             />
             <NavButton
               href="/embedded"
               icon={<Cpu className="w-8 h-8" />}
               title="Embedded"
-              description="Hardware & microcontrollers"
+              description="Firmware, IoT & PCB design"
               color={activeColor.primary}
-              delay={0.8}
+              delay={0.35}
             />
             <NavButton
               href="/business"
@@ -210,7 +247,7 @@ export default function LiquidGlassHero() {
               title="Business"
               description="Leadership & strategy"
               color={activeColor.primary}
-              delay={1.0}
+              delay={0.4}
             />
           </div>
 
@@ -218,7 +255,7 @@ export default function LiquidGlassHero() {
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 1.2, type: "spring", bounce: 0.4 }}
+            transition={{ duration: 0.5, delay: 0.45 }}
             className="mt-8 relative z-10"
           >
             <Link href="/projects" className="block outline-none group">
@@ -251,9 +288,9 @@ function NavButton({ href, icon, title, description, color, delay }: { href: str
   return (
     <Link href={href} className="block h-full outline-none group">
       <motion.div
-        initial={{ opacity: 0, y: 30 }}
+        initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.8, delay, type: "spring", bounce: 0.5 }}
+        transition={{ duration: 0.5, delay, ease: "easeOut" }}
         whileHover={{ y: -8, scale: 1.02 }}
         whileTap={{ scale: 0.98 }}
         className="h-full flex flex-col items-center text-center p-8 rounded-3xl border border-white/50 bg-white/40 backdrop-blur-xl shadow-lg hover:shadow-2xl hover:bg-white/60 transition-all duration-300 relative overflow-hidden"

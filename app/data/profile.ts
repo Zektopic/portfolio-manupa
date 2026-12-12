@@ -1,6 +1,6 @@
 export const profileData = {
   name: "Manupa Wickramasinghe",
-  title: "Cloud Infrastructure Engineer | Electronics and Embedded Systems Enthusiast",
+  title: "Cloud Infrastructure Engineer | Kubernetes, Azure & Infrastructure Security",
   location: "Colombo, Western Province, Sri Lanka",
   followers: "1,400",
   connections: "500+",

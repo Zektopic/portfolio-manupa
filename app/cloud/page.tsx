@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import CloudScene from "@/components/CloudScene";
-import { ArrowLeft, CloudCog, Server, Shield, Database, Briefcase } from "lucide-react";
+import { ArrowLeft, CloudCog, Server, Shield, Activity, Briefcase, LayoutGrid } from "lucide-react";
 import Link from "next/link";
 import { experienceData } from "../data/experience";
 import { ExperiencePreviewCard } from "../components/experience-preview-card";
@@ -47,7 +47,7 @@ export default function CloudExperience() {
             transition={{ duration: 1.2, delay: 0.6 }}
             className="text-5xl md:text-7xl font-light tracking-tight text-slate-800 mb-6 text-center md:text-left"
           >
-            Cloud <span className="font-semibold bg-clip-text text-transparent bg-gradient-to-r from-sky-500 to-indigo-600">Engineer</span>
+            Cloud <span className="font-semibold bg-clip-text text-transparent bg-gradient-to-r from-sky-500 to-indigo-600">Infrastructure</span>
           </motion.h1>
 
           <motion.p
@@ -56,33 +56,33 @@ export default function CloudExperience() {
             transition={{ duration: 1, delay: 0.9 }}
             className="text-lg md:text-2xl text-slate-600 mb-16 font-light leading-relaxed max-w-2xl text-center md:text-left"
           >
-            Designing, deploying, and managing scalable, highly-available infrastructure that seamlessly scales over the horizon.
+            I keep a fleet of 65+ production AKS clusters upgraded, patched and observable at Sitecore, with everything in Terraform and Flux, and I build the tooling that makes that repeatable.
           </motion.p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
             <ServiceCard
               delay={1.1}
-              icon={<Server className="w-6 h-6 text-sky-500" />}
-              title="Infrastructure as Code"
-              description="Automating cloud deployments using Terraform and CloudFormation to ensure reproducible and reliable environments."
+              icon={<CloudCog className="w-6 h-6 text-sky-500" />}
+              title="Kubernetes at fleet scale"
+              description="Provisioning and upgrading production AKS clusters across Kubernetes and Flux versions with GitOps, Helm and RBAC, planned and rolled out through change approval."
             />
             <ServiceCard
               delay={1.2}
-              icon={<Database className="w-6 h-6 text-indigo-500" />}
-              title="Serverless Architecture"
-              description="Designing cost-efficient, event-driven applications utilizing AWS Lambda, DynamoDB, and API Gateway."
+              icon={<Server className="w-6 h-6 text-indigo-500" />}
+              title="Infrastructure as Code"
+              description="Moving Azure infrastructure from manual setup to Terraform and Terraform Cloud, with Key Vault, networking and automation accounts defined in code."
             />
             <ServiceCard
               delay={1.3}
               icon={<Shield className="w-6 h-6 text-teal-500" />}
-              title="Cloud Security"
-              description="Implementing strict IAM policies, network security groups, and zero-trust architectures to protect cloud workloads."
+              title="Infrastructure security"
+              description="Rolling out Wiz scanning and leading CVE remediation across AKS node pools, kernels and VMs, and advising the security team on infrastructure decisions."
             />
             <ServiceCard
               delay={1.4}
-              icon={<CloudCog className="w-6 h-6 text-blue-500" />}
-              title="Container Orchestration"
-              description="Deploying and managing microservices using Docker, Kubernetes (EKS/AKS), and CI/CD pipelines."
+              icon={<Activity className="w-6 h-6 text-blue-500" />}
+              title="Observability and tooling"
+              description="Prometheus exporters, network DaemonSets and automation in Rust, Go and Python, from quota forecasting to finding orphaned Azure resources."
             />
           </div>
 
@@ -115,6 +115,14 @@ export default function CloudExperience() {
               ))}
             </div>
           </motion.div>
+
+          <Link
+            href="/projects"
+            className="mt-10 inline-flex items-center gap-2 rounded-full bg-slate-900 px-5 py-2.5 text-sm font-semibold text-white shadow-md transition-colors hover:bg-slate-700"
+          >
+            <LayoutGrid className="w-4 h-4" />
+            Browse all projects
+          </Link>
         </motion.div>
       </div>
     </main>

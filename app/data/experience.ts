@@ -42,6 +42,59 @@ export const experienceData = [
     skills: ["Terraform", "Microsoft Azure", "+12 skills"]
   },
   {
+    id: 9,
+    slug: "sensyte",
+    company: "Sensyte",
+    logo: "/logos/sensyte.svg",
+    position: "Embedded Firmware Engineer",
+    type: "Contract",
+    duration: "Jun 2026 - Present",
+    location: "Remote",
+    summary: "Own the firmware and release tooling for Sensyte's ESP32-S3 ESM devices: ESP-IDF firmware, a configuration web UI, OTA updates and a browser-based USB flasher.",
+    domains: ["embedded"] as ("cloud" | "embedded" | "business")[],
+    techStack: [
+      { name: "Espressif", logo: "https://cdn.simpleicons.org/espressif" },
+      { name: "C", logo: "https://cdn.simpleicons.org/c" },
+      { name: "MQTT", logo: "https://cdn.simpleicons.org/mqtt" },
+      { name: "Cloudflare Pages", logo: "https://cdn.simpleicons.org/cloudflarepages" },
+      { name: "JavaScript", logo: "https://cdn.simpleicons.org/javascript" },
+    ],
+    description: [
+      "Develop ESP-IDF firmware for the ESP32-S3 ESM devices and ship it through a versioned release line from v1 to v2.3.",
+      "Added Modbus polling, RS485 latency improvements, GPIO support, Wi-Fi reconnect handling and MQTT readings tagged with the device name.",
+      "Built on-device time-series storage for readings, with purging and averaging, alongside a configuration web UI served from the device's access point.",
+      "Built over-the-air updates hosted on Cloudflare Pages, with a version manifest and SHA-256 checks that devices poll on a schedule.",
+      "Built a browser USB flasher with esptool-js and Web Serial for updates, full flashes and factory resets, so devices can be flashed without a toolchain.",
+      "Wrote PowerShell and Bash build-and-deploy scripts that validate firmware artifacts and embedded versions before anything is published.",
+      "Fixed field issues across OTA, TLS, the boot watchdog and web server hangs."
+    ],
+    skills: ["ESP-IDF", "ESP32-S3", "Modbus", "RS485", "OTA", "Web Serial"]
+  },
+  {
+    id: 10,
+    slug: "circuitup",
+    company: "CircuitUP",
+    logo: "/logos/circuitup.svg",
+    position: "Firmware Engineer",
+    type: "Contract",
+    duration: "Ongoing",
+    location: "Sri Lanka",
+    summary: "Own the firmware for an ESP32 industrial gateway that bridges CANopen to Modbus RTU and Modbus TCP for a client, working alongside the electronics lead.",
+    domains: ["embedded"] as ("cloud" | "embedded" | "business")[],
+    techStack: [
+      { name: "Espressif", logo: "https://cdn.simpleicons.org/espressif" },
+      { name: "C", logo: "https://cdn.simpleicons.org/c" },
+      { name: "Jira", logo: "https://cdn.simpleicons.org/jira" },
+      { name: "Confluence", logo: "https://cdn.simpleicons.org/confluence" },
+    ],
+    description: [
+      "Responsible for the firmware of an ESP32-based gateway that translates between CANopen and Modbus RTU / Modbus TCP.",
+      "Work with the hardware lead, who designs the electronics, from requirements through bring-up and testing.",
+      "Plan and document the work in Jira and Confluence."
+    ],
+    skills: ["ESP32", "CANopen", "Modbus RTU", "Modbus TCP", "Firmware"]
+  },
+  {
     id: 2,
     slug: "igt1-lanka",
     company: "IGT1 Lanka",

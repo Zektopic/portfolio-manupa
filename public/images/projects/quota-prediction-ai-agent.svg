@@ -1,62 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" role="img" aria-label="Quota prediction AI agent">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#0f0c29"/>
-      <stop offset="100%" style="stop-color:#1a1060"/>
+    <linearGradient id="bgquotapredictio" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16061a"/>
+      <stop offset="1" stop-color="#4a0f52"/>
     </linearGradient>
-    <linearGradient id="aiGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#7c3aed"/>
-      <stop offset="100%" style="stop-color:#0078D4"/>
+    <radialGradient id="glowquotapredictio" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#d946ef" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#d946ef" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardquotapredictio" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.03"/>
     </linearGradient>
+    <linearGradient id="fadequotapredictio" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a0f52" stop-opacity="0"/>
+      <stop offset="1" stop-color="#4a0f52" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="areaquotapredictio" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d946ef" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#d946ef" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dotsquotapredictio" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
   </defs>
-  <rect width="100%" height="100%" fill="url(#bg)"/>
-  <!-- Neural network connections -->
-  <g stroke="#7c3aed" stroke-width="0.8" opacity="0.25">
-    <!-- Input to hidden -->
-    <line x1="150" y1="160" x2="320" y2="180"/><line x1="150" y1="200" x2="320" y2="180"/>
-    <line x1="150" y1="240" x2="320" y2="180"/><line x1="150" y1="280" x2="320" y2="240"/>
-    <line x1="150" y1="160" x2="320" y2="240"/><line x1="150" y1="200" x2="320" y2="240"/>
-    <line x1="150" y1="240" x2="320" y2="300"/><line x1="150" y1="280" x2="320" y2="300"/>
-    <line x1="150" y1="320" x2="320" y2="300"/>
-    <!-- Hidden to output -->
-    <line x1="320" y1="180" x2="490" y2="200"/><line x1="320" y1="240" x2="490" y2="200"/>
-    <line x1="320" y1="300" x2="490" y2="200"/><line x1="320" y1="180" x2="490" y2="280"/>
-    <line x1="320" y1="240" x2="490" y2="280"/><line x1="320" y1="300" x2="490" y2="280"/>
-    <!-- Output to prediction -->
-    <line x1="490" y1="200" x2="640" y2="240"/><line x1="490" y1="280" x2="640" y2="240"/>
-  </g>
-  <!-- Input nodes -->
-  <g fill="#0078D4">
-    <circle cx="150" cy="160" r="10"/><circle cx="150" cy="200" r="10"/>
-    <circle cx="150" cy="240" r="10"/><circle cx="150" cy="280" r="10"/>
-    <circle cx="150" cy="320" r="10"/>
-  </g>
-  <!-- Hidden nodes -->
-  <g fill="#7c3aed">
-    <circle cx="320" cy="180" r="12"/><circle cx="320" cy="240" r="12"/><circle cx="320" cy="300" r="12"/>
-  </g>
-  <!-- Output nodes -->
-  <g fill="url(#aiGrad)">
-    <circle cx="490" cy="200" r="12"/><circle cx="490" cy="280" r="12"/>
-  </g>
-  <!-- Prediction -->
-  <circle cx="640" cy="240" r="18" fill="none" stroke="#00e5ff" stroke-width="2"/>
-  <circle cx="640" cy="240" r="10" fill="#00e5ff" opacity="0.8"/>
-  <!-- Math prediction lines -->
-  <g stroke="#00e5ff" stroke-width="1" opacity="0.3">
-    <polyline points="660,240 700,180 720,200 740,160 760,120"/>
-    <polyline points="660,240 700,230 720,220 740,210 760,200" stroke-dasharray="4,3"/>
-  </g>
-  <!-- Labels -->
-  <text x="130" y="136" text-anchor="middle" fill="#60a5fa" font-family="system-ui,sans-serif" font-size="9">Metrics</text>
-  <text x="640" y="290" text-anchor="middle" fill="#00e5ff" font-family="system-ui,sans-serif" font-size="9">Prediction</text>
-  <!-- Azure OpenAI badge -->
-  <rect x="20" y="16" width="160" height="28" rx="6" fill="url(#aiGrad)" opacity="0.9"/>
-  <text x="100" y="34" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="system-ui,sans-serif" font-size="11" font-weight="700">✦ AZURE OPENAI</text>
-  <!-- Math badge -->
-  <rect x="620" y="16" width="160" height="28" rx="6" fill="#7c3aed" opacity="0.85"/>
-  <text x="700" y="34" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="system-ui,sans-serif" font-size="11" font-weight="700">∫ MATHEMATICAL</text>
-  <!-- Title -->
-  <text x="400" y="430" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="system-ui,sans-serif" font-size="17" font-weight="700">Quota Prediction AI Agent</text>
-  <text x="400" y="454" text-anchor="middle" dominant-baseline="middle" fill="#c4b5fd" font-family="system-ui,sans-serif" font-size="11">Hybrid Math Predictions · LLM Agentic Experience · Azure</text>
+  <rect width="800" height="480" fill="url(#bgquotapredictio)"/>
+  <rect width="800" height="480" fill="url(#dotsquotapredictio)"/>
+  <circle cx="400" cy="200" r="260" fill="url(#glowquotapredictio)" opacity="0.6"/>
+  <rect x="120" y="90" width="440" height="226" rx="14" fill="url(#cardquotapredictio)" stroke="#ffffff" stroke-width="1" opacity="0.9" stroke-opacity="0.12"/>
+  <text x="142" y="112" text-anchor="start" dominant-baseline="central" fill="#e2e8f0" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700">quota usage</text>
+  <line x1="142" y1="140" x2="540" y2="140" stroke="#f43f5e" stroke-width="2" stroke-dasharray="6 5" opacity="0.8"/>
+  <text x="540" y="128" text-anchor="end" dominant-baseline="central" fill="#fda4af" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700">limit</text>
+  <path d="M352 238 L392 210 L432 180 L472 150 L512 120 L512 194 L472 206 L432 220 L392 230 L352 238 Z" fill="#d946ef" fill-opacity="0.18"/>
+  <path d="M142 290 L172 282 L202 286 L232 270 L262 262 L292 266 L322 248 L352 238" fill="none" stroke="#e2e8f0" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M352 238 L392 220 L432 200 L472 178 L512 158" fill="none" stroke="#d946ef" stroke-width="3" stroke-dasharray="7 5"/>
+  <circle cx="512" cy="158" r="6" fill="#d946ef"/>
+  <line x1="352" y1="150" x2="352" y2="300" stroke="#ffffff" stroke-opacity="0.2"/>
+  <text x="358" y="300" text-anchor="start" dominant-baseline="central" fill="#f0abfc" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="600">forecast</text>
+  <circle cx="650" cy="190" r="58" fill="#d946ef" fill-opacity="0.22" stroke="#d946ef" stroke-opacity="0.6"/>
+  <path d="M650 156 Q650 186 680 186 Q650 186 650 216 Q650 186 620 186 Q650 186 650 156 Z" fill="#f0abfc"/>
+  <path d="M684 138 Q684 150 696 150 Q684 150 684 162 Q684 150 672 150 Q684 150 684 138 Z" fill="#f0abfc"/>
+  <text x="650" y="272" text-anchor="middle" dominant-baseline="central" fill="#f0abfc" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700">agent</text>
+  <rect x="0" y="330" width="800" height="150" fill="url(#fadequotapredictio)"/>
+  <rect x="40" y="40" width="267" height="28" rx="14" fill="#d946ef" fill-opacity="0.18" stroke="#d946ef" stroke-opacity="0.55"/>
+  <circle cx="54" cy="54" r="3.5" fill="#f0abfc"/>
+  <text x="64" y="54.5" dominant-baseline="central" fill="#f0abfc" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4">AZURE OPENAI · FORECASTING</text>
+  <text x="400" y="368" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="27" font-weight="800" letter-spacing="-0.3">Quota Prediction AI Agent</text>
+  <rect x="225.8" y="394" width="108.4" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="280.0" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#f0abfc" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Azure OpenAI</text>
+  <rect x="344.2" y="394" width="65.2" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="376.8" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#f0abfc" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Python</text>
+  <rect x="419.4" y="394" width="43.6" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="441.2" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#f0abfc" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">LLM</text>
+  <rect x="473.0" y="394" width="101.2" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="523.6" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#f0abfc" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Time Series</text>
 </svg>

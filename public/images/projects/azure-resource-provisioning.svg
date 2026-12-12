@@ -1,46 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" role="img" aria-label="Azure resource provisioning">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#001848"/>
-      <stop offset="100%" style="stop-color:#0028a0"/>
+    <linearGradient id="bgazureresourcep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060d1f"/>
+      <stop offset="1" stop-color="#13265a"/>
     </linearGradient>
+    <radialGradient id="glowazureresourcep" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardazureresourcep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="fadeazureresourcep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#13265a" stop-opacity="0"/>
+      <stop offset="1" stop-color="#13265a" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="areaazureresourcep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dotsazureresourcep" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
   </defs>
-  <rect width="100%" height="100%" fill="url(#bg)"/>
-  <!-- Azure logo (simplified geometric) -->
-  <g transform="translate(350,60)" opacity="0.25">
-    <polygon points="25,80 65,0 105,80 85,80 65,35 45,80" fill="#50b4ff"/>
-    <polygon points="45,80 65,50 85,80" fill="#0078D4"/>
-  </g>
-  <!-- Resource icons grid -->
-  <g>
-    <!-- Row 1 -->
-    <rect x="140" y="150" width="100" height="70" rx="8" fill="#0063b1" opacity="0.8" stroke="#50b4ff" stroke-width="1"/>
-    <text x="190" y="182" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="system-ui,sans-serif" font-size="10" font-weight="600">Subscription</text>
-    <text x="190" y="198" text-anchor="middle" fill="#90c8ff" font-family="system-ui,sans-serif" font-size="9">Azure</text>
-    <rect x="260" y="150" width="100" height="70" rx="8" fill="#0052a3" opacity="0.8" stroke="#50b4ff" stroke-width="1"/>
-    <text x="310" y="182" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="system-ui,sans-serif" font-size="10" font-weight="600">Key Vault</text>
-    <text x="310" y="198" text-anchor="middle" fill="#90c8ff" font-family="system-ui,sans-serif" font-size="9">Secrets</text>
-    <rect x="380" y="150" width="100" height="70" rx="8" fill="#0040a0" opacity="0.8" stroke="#50b4ff" stroke-width="1"/>
-    <text x="430" y="182" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="system-ui,sans-serif" font-size="10" font-weight="600">Service</text>
-    <text x="430" y="198" text-anchor="middle" fill="#90c8ff" font-family="system-ui,sans-serif" font-size="9">Principal</text>
-    <rect x="500" y="150" width="100" height="70" rx="8" fill="#003080" opacity="0.8" stroke="#50b4ff" stroke-width="1"/>
-    <text x="550" y="182" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="system-ui,sans-serif" font-size="10" font-weight="600">Resource</text>
-    <text x="550" y="198" text-anchor="middle" fill="#90c8ff" font-family="system-ui,sans-serif" font-size="9">Groups</text>
-    <!-- Row 2 -->
-    <rect x="200" y="250" width="100" height="70" rx="8" fill="#0078D4" opacity="0.8" stroke="#50b4ff" stroke-width="1"/>
-    <text x="250" y="282" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="system-ui,sans-serif" font-size="10" font-weight="600">AKS</text>
-    <text x="250" y="298" text-anchor="middle" fill="#d0eaff" font-family="system-ui,sans-serif" font-size="9">Kubernetes</text>
-    <rect x="320" y="250" width="100" height="70" rx="8" fill="#005ab5" opacity="0.8" stroke="#50b4ff" stroke-width="1"/>
-    <text x="370" y="282" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="system-ui,sans-serif" font-size="10" font-weight="600">VNet</text>
-    <text x="370" y="298" text-anchor="middle" fill="#d0eaff" font-family="system-ui,sans-serif" font-size="9">Networking</text>
-    <rect x="440" y="250" width="100" height="70" rx="8" fill="#0046a0" opacity="0.8" stroke="#50b4ff" stroke-width="1"/>
-    <text x="490" y="282" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="system-ui,sans-serif" font-size="10" font-weight="600">Automation</text>
-    <text x="490" y="298" text-anchor="middle" fill="#d0eaff" font-family="system-ui,sans-serif" font-size="9">Accounts</text>
-  </g>
-  <!-- Azure badge -->
-  <rect x="20" y="16" width="130" height="28" rx="6" fill="#0078D4" opacity="0.9"/>
-  <text x="85" y="34" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="system-ui,sans-serif" font-size="11" font-weight="700">☁ AZURE</text>
-  <!-- Title -->
-  <text x="400" y="430" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="system-ui,sans-serif" font-size="17" font-weight="700">Azure Resource Provisioning</text>
-  <text x="400" y="454" text-anchor="middle" dominant-baseline="middle" fill="#6eb9ff" font-family="system-ui,sans-serif" font-size="11">Subscriptions · Key Vaults · Service Principals · Clusters · Automation</text>
+  <rect width="800" height="480" fill="url(#bgazureresourcep)"/>
+  <rect width="800" height="480" fill="url(#dotsazureresourcep)"/>
+  <circle cx="400" cy="200" r="260" fill="url(#glowazureresourcep)" opacity="0.6"/>
+  <rect x="300" y="88" width="200" height="46" rx="12" fill="url(#cardazureresourcep)" stroke="#ffffff" stroke-width="1" opacity="0.9" stroke-opacity="0.12"/>
+  <text x="400" y="111" text-anchor="middle" dominant-baseline="central" fill="#e2e8f0" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="800">Subscription</text>
+  <line x1="400" y1="134" x2="400" y2="162" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" opacity="0.85"/><polygon points="400,162 396.1,153.9 403.9,153.9" fill="#3b82f6" opacity="0.85"/>
+  <rect x="290" y="164" width="220" height="40" rx="12" fill="url(#cardazureresourcep)" stroke="#ffffff" stroke-width="1" opacity="0.9" stroke-opacity="0.12"/>
+  <text x="400" y="184" text-anchor="middle" dominant-baseline="central" fill="#93c5fd" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="700">Resource groups</text>
+  <path d="M400 204 C400 228 220 222 220 246" fill="none" stroke="#3b82f6" stroke-width="2" opacity="0.7"/>
+  <rect x="160" y="248" width="120" height="58" rx="12" fill="#3b82f6" fill-opacity="0.16" stroke="#3b82f6" stroke-opacity="0.6"/>
+  <text x="220" y="270" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="700">AKS</text>
+  <rect x="190" y="285" width="60" height="6" rx="3" fill="#93c5fd" opacity="0.55"/>
+  <path d="M400 204 C400 228 360 222 360 246" fill="none" stroke="#3b82f6" stroke-width="2" opacity="0.7"/>
+  <rect x="300" y="248" width="120" height="58" rx="12" fill="#3b82f6" fill-opacity="0.16" stroke="#3b82f6" stroke-opacity="0.6"/>
+  <text x="360" y="270" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="700">VNet</text>
+  <rect x="330" y="285" width="60" height="6" rx="3" fill="#93c5fd" opacity="0.55"/>
+  <path d="M400 204 C400 228 500 222 500 246" fill="none" stroke="#3b82f6" stroke-width="2" opacity="0.7"/>
+  <rect x="440" y="248" width="120" height="58" rx="12" fill="#3b82f6" fill-opacity="0.16" stroke="#3b82f6" stroke-opacity="0.6"/>
+  <text x="500" y="270" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="700">Key Vault</text>
+  <rect x="470" y="285" width="60" height="6" rx="3" fill="#93c5fd" opacity="0.55"/>
+  <path d="M400 204 C400 228 640 222 640 246" fill="none" stroke="#3b82f6" stroke-width="2" opacity="0.7"/>
+  <rect x="580" y="248" width="120" height="58" rx="12" fill="#3b82f6" fill-opacity="0.16" stroke="#3b82f6" stroke-opacity="0.6"/>
+  <text x="640" y="270" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="700">Automation</text>
+  <rect x="610" y="285" width="60" height="6" rx="3" fill="#93c5fd" opacity="0.55"/>
+  <rect x="0" y="330" width="800" height="150" fill="url(#fadeazureresourcep)"/>
+  <rect x="40" y="40" width="196" height="28" rx="14" fill="#3b82f6" fill-opacity="0.18" stroke="#3b82f6" stroke-opacity="0.55"/>
+  <circle cx="54" cy="54" r="3.5" fill="#93c5fd"/>
+  <text x="64" y="54.5" dominant-baseline="central" fill="#93c5fd" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4">AZURE · AUTOMATION</text>
+  <text x="400" y="368" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="27" font-weight="800" letter-spacing="-0.3">Azure Resource Provisioning</text>
+  <rect x="243.8" y="394" width="58.0" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="272.8" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#93c5fd" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Azure</text>
+  <rect x="311.8" y="394" width="43.6" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="333.6" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#93c5fd" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">AKS</text>
+  <rect x="365.4" y="394" width="94.0" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="412.4" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#93c5fd" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Networking</text>
+  <rect x="469.4" y="394" width="86.8" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="512.8" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#93c5fd" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Terraform</text>
 </svg>

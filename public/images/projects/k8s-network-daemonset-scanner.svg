@@ -1,36 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" role="img" aria-label="Kubernetes network DaemonSet scanner and spidermap">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#1a1f3c"/>
-      <stop offset="100%" style="stop-color:#0d1b2a"/>
+    <linearGradient id="bgk8snetworkdaem" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#031417"/>
+      <stop offset="1" stop-color="#083344"/>
     </linearGradient>
+    <radialGradient id="glowk8snetworkdaem" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardk8snetworkdaem" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="fadek8snetworkdaem" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#083344" stop-opacity="0"/>
+      <stop offset="1" stop-color="#083344" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="areak8snetworkdaem" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dotsk8snetworkdaem" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
   </defs>
-  <rect width="100%" height="100%" fill="url(#bg)"/>
-  <!-- Spider web lines -->
-  <g stroke="#326CE5" stroke-width="0.8" opacity="0.3">
-    <line x1="400" y1="240" x2="200" y2="120"/><line x1="400" y1="240" x2="600" y2="120"/>
-    <line x1="400" y1="240" x2="650" y2="280"/><line x1="400" y1="240" x2="550" y2="380"/>
-    <line x1="400" y1="240" x2="250" y2="380"/><line x1="400" y1="240" x2="150" y2="280"/>
-    <!-- Rings -->
-    <circle cx="400" cy="240" r="60" fill="none"/><circle cx="400" cy="240" r="120" fill="none"/>
-    <circle cx="400" cy="240" r="180" fill="none"/>
-    <!-- Cross connections -->
-    <line x1="200" y1="120" x2="600" y2="120"/><line x1="600" y1="120" x2="650" y2="280"/>
-    <line x1="650" y1="280" x2="550" y2="380"/><line x1="550" y1="380" x2="250" y2="380"/>
-    <line x1="250" y1="380" x2="150" y2="280"/><line x1="150" y1="280" x2="200" y2="120"/>
-  </g>
-  <!-- Node circles -->
-  <circle cx="400" cy="240" r="14" fill="#326CE5"/>
-  <circle cx="200" cy="120" r="10" fill="#326CE5" opacity="0.8"/>
-  <circle cx="600" cy="120" r="10" fill="#326CE5" opacity="0.8"/>
-  <circle cx="650" cy="280" r="10" fill="#326CE5" opacity="0.8"/>
-  <circle cx="550" cy="380" r="10" fill="#326CE5" opacity="0.8"/>
-  <circle cx="250" cy="380" r="10" fill="#326CE5" opacity="0.8"/>
-  <circle cx="150" cy="280" r="10" fill="#326CE5" opacity="0.8"/>
-  <!-- Kubernetes badge -->
-  <rect x="20" y="16" width="140" height="28" rx="6" fill="#326CE5" opacity="0.9"/>
-  <text x="90" y="34" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="system-ui,sans-serif" font-size="11" font-weight="700">⎈  KUBERNETES</text>
-  <!-- Title -->
-  <text x="400" y="430" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="system-ui,sans-serif" font-size="17" font-weight="700">K8s Network DaemonSet Scanner</text>
-  <text x="400" y="454" text-anchor="middle" dominant-baseline="middle" fill="#326CE5" font-family="system-ui,sans-serif" font-size="11">Spidermap · Service Health · Connection Debugging</text>
+  <rect width="800" height="480" fill="url(#bgk8snetworkdaem)"/>
+  <rect width="800" height="480" fill="url(#dotsk8snetworkdaem)"/>
+  <circle cx="400" cy="200" r="260" fill="url(#glowk8snetworkdaem)" opacity="0.6"/>
+  <line x1="400" y1="200" x2="400.0" y2="82.0" stroke="#06b6d4" stroke-width="2" opacity="0.65"/>
+  <line x1="400" y1="200" x2="495.6" y2="126.5" stroke="#06b6d4" stroke-width="2" opacity="0.65"/>
+  <line x1="400" y1="200" x2="580.1" y2="179.5" stroke="#f43f5e" stroke-width="2" opacity="0.65" stroke-dasharray="5 5"/>
+  <line x1="400" y1="200" x2="528.9" y2="248.0" stroke="#06b6d4" stroke-width="2" opacity="0.65"/>
+  <line x1="400" y1="200" x2="462.6" y2="310.9" stroke="#06b6d4" stroke-width="2" opacity="0.65"/>
+  <line x1="400" y1="200" x2="349.1" y2="290.2" stroke="#06b6d4" stroke-width="2" opacity="0.65"/>
+  <line x1="400" y1="200" x2="241.6" y2="259.0" stroke="#f43f5e" stroke-width="2" opacity="0.65" stroke-dasharray="5 5"/>
+  <line x1="400" y1="200" x2="253.5" y2="183.3" stroke="#06b6d4" stroke-width="2" opacity="0.65"/>
+  <line x1="400" y1="200" x2="282.4" y2="109.6" stroke="#06b6d4" stroke-width="2" opacity="0.65"/>
+  <line x1="400.0" y1="82.0" x2="495.6" y2="126.5" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
+  <line x1="495.6" y1="126.5" x2="580.1" y2="179.5" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
+  <line x1="580.1" y1="179.5" x2="528.9" y2="248.0" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
+  <line x1="528.9" y1="248.0" x2="462.6" y2="310.9" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
+  <line x1="462.6" y1="310.9" x2="349.1" y2="290.2" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
+  <line x1="349.1" y1="290.2" x2="241.6" y2="259.0" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
+  <line x1="241.6" y1="259.0" x2="253.5" y2="183.3" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
+  <line x1="253.5" y1="183.3" x2="282.4" y2="109.6" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
+  <line x1="282.4" y1="109.6" x2="400.0" y2="82.0" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
+  <circle cx="400.0" cy="82.0" r="16" fill="#083344" stroke="#06b6d4" stroke-width="3"/>
+  <circle cx="400.0" cy="82.0" r="6" fill="#06b6d4"/>
+  <circle cx="495.6" cy="126.5" r="16" fill="#083344" stroke="#06b6d4" stroke-width="3"/>
+  <circle cx="495.6" cy="126.5" r="6" fill="#06b6d4"/>
+  <circle cx="580.1" cy="179.5" r="16" fill="#083344" stroke="#f43f5e" stroke-width="3"/>
+  <circle cx="580.1" cy="179.5" r="6" fill="#f43f5e"/>
+  <circle cx="528.9" cy="248.0" r="16" fill="#083344" stroke="#06b6d4" stroke-width="3"/>
+  <circle cx="528.9" cy="248.0" r="6" fill="#06b6d4"/>
+  <circle cx="462.6" cy="310.9" r="16" fill="#083344" stroke="#06b6d4" stroke-width="3"/>
+  <circle cx="462.6" cy="310.9" r="6" fill="#06b6d4"/>
+  <circle cx="349.1" cy="290.2" r="16" fill="#083344" stroke="#06b6d4" stroke-width="3"/>
+  <circle cx="349.1" cy="290.2" r="6" fill="#06b6d4"/>
+  <circle cx="241.6" cy="259.0" r="16" fill="#083344" stroke="#f43f5e" stroke-width="3"/>
+  <circle cx="241.6" cy="259.0" r="6" fill="#f43f5e"/>
+  <circle cx="253.5" cy="183.3" r="16" fill="#083344" stroke="#06b6d4" stroke-width="3"/>
+  <circle cx="253.5" cy="183.3" r="6" fill="#06b6d4"/>
+  <circle cx="282.4" cy="109.6" r="16" fill="#083344" stroke="#06b6d4" stroke-width="3"/>
+  <circle cx="282.4" cy="109.6" r="6" fill="#06b6d4"/>
+  <circle cx="400" cy="200" r="46" fill="#06b6d4" fill-opacity="0.2"/>
+  <polygon points="400.00,168.00 425.02,180.05 431.20,207.12 413.88,228.83 386.12,228.83 368.80,207.12 374.98,180.05" fill="#06b6d4"/>
+  <circle cx="400" cy="200" r="13.4" fill="none" stroke="#083344" stroke-width="3.2"/>
+  <line x1="400.0" y1="193.6" x2="400.0" y2="178.2" stroke="#083344" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="405.0" y1="196.0" x2="417.0" y2="186.4" stroke="#083344" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="406.2" y1="201.4" x2="421.2" y2="204.8" stroke="#083344" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="402.8" y1="205.8" x2="409.4" y2="219.6" stroke="#083344" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="397.2" y1="205.8" x2="390.6" y2="219.6" stroke="#083344" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="393.8" y1="201.4" x2="378.8" y2="204.8" stroke="#083344" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="395.0" y1="196.0" x2="383.0" y2="186.4" stroke="#083344" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="400" cy="200" r="4.5" fill="#083344"/>
+  <rect x="0" y="330" width="800" height="150" fill="url(#fadek8snetworkdaem)"/>
+  <rect x="40" y="40" width="214" height="28" rx="14" fill="#06b6d4" fill-opacity="0.18" stroke="#06b6d4" stroke-opacity="0.55"/>
+  <circle cx="54" cy="54" r="3.5" fill="#67e8f9"/>
+  <text x="64" y="54.5" dominant-baseline="central" fill="#67e8f9" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4">KUBERNETES · NETWORK</text>
+  <text x="400" y="368" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="27" font-weight="800" letter-spacing="-0.3">Network DaemonSet Scanner</text>
+  <rect x="254.6" y="394" width="86.8" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="298.0" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#67e8f9" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">DaemonSet</text>
+  <rect x="351.4" y="394" width="36.4" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="369.6" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#67e8f9" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Go</text>
+  <rect x="397.8" y="394" width="94.0" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="444.8" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#67e8f9" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Prometheus</text>
+  <rect x="501.8" y="394" width="43.6" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="523.6" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#67e8f9" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">AKS</text>
 </svg>

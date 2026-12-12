@@ -1,36 +1,89 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" role="img" aria-label="Kubernetes cluster provisioning">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#0a1628"/>
-      <stop offset="100%" style="stop-color:#0d2744"/>
+    <linearGradient id="bgk8sclusterprov" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090a1f"/>
+      <stop offset="1" stop-color="#1e1b4b"/>
     </linearGradient>
+    <radialGradient id="glowk8sclusterprov" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6366f1" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardk8sclusterprov" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="fadek8sclusterprov" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e1b4b" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1e1b4b" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="areak8sclusterprov" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6366f1" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dotsk8sclusterprov" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
   </defs>
-  <rect width="100%" height="100%" fill="url(#bg)"/>
-  <!-- Cluster boxes -->
-  <g>
-    <!-- Contenthub cluster -->
-    <rect x="80" y="150" width="180" height="140" rx="12" fill="#326CE5" fill-opacity="0.15" stroke="#326CE5" stroke-width="1.5"/>
-    <text x="170" y="200" text-anchor="middle" fill="#60a5fa" font-family="system-ui,sans-serif" font-size="10" font-weight="600">⎈  K8S CLUSTER</text>
-    <text x="170" y="220" text-anchor="middle" fill="white" font-family="system-ui,sans-serif" font-size="13" font-weight="700">Contenthub</text>
-    <circle cx="140" cy="255" r="6" fill="#326CE5" opacity="0.7"/><circle cx="165" cy="255" r="6" fill="#326CE5" opacity="0.7"/><circle cx="190" cy="255" r="6" fill="#326CE5" opacity="0.7"/><circle cx="215" cy="255" r="6" fill="#326CE5" opacity="0.5"/>
-    <!-- XMCloud cluster -->
-    <rect x="310" y="150" width="180" height="140" rx="12" fill="#0078D4" fill-opacity="0.15" stroke="#0078D4" stroke-width="1.5"/>
-    <text x="400" y="200" text-anchor="middle" fill="#60a5fa" font-family="system-ui,sans-serif" font-size="10" font-weight="600">⎈  K8S CLUSTER</text>
-    <text x="400" y="220" text-anchor="middle" fill="white" font-family="system-ui,sans-serif" font-size="13" font-weight="700">XM Cloud</text>
-    <circle cx="370" cy="255" r="6" fill="#0078D4" opacity="0.7"/><circle cx="395" cy="255" r="6" fill="#0078D4" opacity="0.7"/><circle cx="420" cy="255" r="6" fill="#0078D4" opacity="0.7"/>
-    <!-- Shared Services cluster -->
-    <rect x="540" y="150" width="180" height="140" rx="12" fill="#7c3aed" fill-opacity="0.15" stroke="#7c3aed" stroke-width="1.5"/>
-    <text x="630" y="200" text-anchor="middle" fill="#c4b5fd" font-family="system-ui,sans-serif" font-size="10" font-weight="600">⎈  K8S CLUSTER</text>
-    <text x="630" y="220" text-anchor="middle" fill="white" font-family="system-ui,sans-serif" font-size="13" font-weight="700">Shared Services</text>
-    <circle cx="600" cy="255" r="6" fill="#7c3aed" opacity="0.7"/><circle cx="625" cy="255" r="6" fill="#7c3aed" opacity="0.7"/><circle cx="650" cy="255" r="6" fill="#7c3aed" opacity="0.7"/><circle cx="675" cy="255" r="6" fill="#7c3aed" opacity="0.5"/>
-  </g>
-  <!-- Azure badge -->
-  <rect x="20" y="16" width="130" height="28" rx="6" fill="#0078D4" opacity="0.9"/>
-  <text x="85" y="34" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="system-ui,sans-serif" font-size="11" font-weight="700">☁ AZURE AKS</text>
-  <!-- Sitecore badge -->
-  <rect x="650" y="16" width="130" height="28" rx="6" fill="#eb1f1f" opacity="0.85"/>
-  <text x="715" y="34" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="system-ui,sans-serif" font-size="11" font-weight="700">◆ SITECORE</text>
-  <!-- Title -->
-  <text x="400" y="430" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="system-ui,sans-serif" font-size="17" font-weight="700">K8s Cluster Provisioning — Sitecore</text>
-  <text x="400" y="454" text-anchor="middle" dominant-baseline="middle" fill="#60a5fa" font-family="system-ui,sans-serif" font-size="11">Contenthub · XM Cloud · Shared Services</text>
+  <rect width="800" height="480" fill="url(#bgk8sclusterprov)"/>
+  <rect width="800" height="480" fill="url(#dotsk8sclusterprov)"/>
+  <circle cx="400" cy="200" r="260" fill="url(#glowk8sclusterprov)" opacity="0.6"/>
+  <rect x="120" y="96" width="170" height="196" rx="14" fill="url(#cardk8sclusterprov)" stroke="#ffffff" stroke-width="1" opacity="0.9" stroke-opacity="0.12"/>
+  <polygon points="205.00,122.00 234.71,136.31 242.05,168.46 221.49,194.24 188.51,194.24 167.95,168.46 175.29,136.31" fill="#6366f1"/>
+  <circle cx="205" cy="160" r="16.0" fill="none" stroke="#1e1b4b" stroke-width="3.8"/>
+  <line x1="205.0" y1="152.4" x2="205.0" y2="134.2" stroke="#1e1b4b" stroke-width="3.0" stroke-linecap="round"/>
+  <line x1="210.9" y1="155.3" x2="225.2" y2="143.9" stroke="#1e1b4b" stroke-width="3.0" stroke-linecap="round"/>
+  <line x1="212.4" y1="161.7" x2="230.2" y2="165.7" stroke="#1e1b4b" stroke-width="3.0" stroke-linecap="round"/>
+  <line x1="208.3" y1="166.8" x2="216.2" y2="183.3" stroke="#1e1b4b" stroke-width="3.0" stroke-linecap="round"/>
+  <line x1="201.7" y1="166.8" x2="193.8" y2="183.3" stroke="#1e1b4b" stroke-width="3.0" stroke-linecap="round"/>
+  <line x1="197.6" y1="161.7" x2="179.8" y2="165.7" stroke="#1e1b4b" stroke-width="3.0" stroke-linecap="round"/>
+  <line x1="199.1" y1="155.3" x2="184.8" y2="143.9" stroke="#1e1b4b" stroke-width="3.0" stroke-linecap="round"/>
+  <circle cx="205" cy="160" r="5.3" fill="#1e1b4b"/>
+  <text x="205" y="228" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="800">Content Hub</text>
+  <rect x="150" y="250" width="30" height="22" rx="6" fill="#6366f1" fill-opacity="0.60"/>
+  <rect x="190" y="250" width="30" height="22" rx="6" fill="#6366f1" fill-opacity="0.45"/>
+  <rect x="230" y="250" width="30" height="22" rx="6" fill="#6366f1" fill-opacity="0.30"/>
+  <rect x="315" y="96" width="170" height="196" rx="14" fill="url(#cardk8sclusterprov)" stroke="#ffffff" stroke-width="1" opacity="0.9" stroke-opacity="0.12"/>
+  <polygon points="400.00,122.00 429.71,136.31 437.05,168.46 416.49,194.24 383.51,194.24 362.95,168.46 370.29,136.31" fill="#6366f1"/>
+  <circle cx="400" cy="160" r="16.0" fill="none" stroke="#1e1b4b" stroke-width="3.8"/>
+  <line x1="400.0" y1="152.4" x2="400.0" y2="134.2" stroke="#1e1b4b" stroke-width="3.0" stroke-linecap="round"/>
+  <line x1="405.9" y1="155.3" x2="420.2" y2="143.9" stroke="#1e1b4b" stroke-width="3.0" stroke-linecap="round"/>
+  <line x1="407.4" y1="161.7" x2="425.2" y2="165.7" stroke="#1e1b4b" stroke-width="3.0" stroke-linecap="round"/>
+  <line x1="403.3" y1="166.8" x2="411.2" y2="183.3" stroke="#1e1b4b" stroke-width="3.0" stroke-linecap="round"/>
+  <line x1="396.7" y1="166.8" x2="388.8" y2="183.3" stroke="#1e1b4b" stroke-width="3.0" stroke-linecap="round"/>
+  <line x1="392.6" y1="161.7" x2="374.8" y2="165.7" stroke="#1e1b4b" stroke-width="3.0" stroke-linecap="round"/>
+  <line x1="394.1" y1="155.3" x2="379.8" y2="143.9" stroke="#1e1b4b" stroke-width="3.0" stroke-linecap="round"/>
+  <circle cx="400" cy="160" r="5.3" fill="#1e1b4b"/>
+  <text x="400" y="228" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="800">XM Cloud</text>
+  <rect x="345" y="250" width="30" height="22" rx="6" fill="#6366f1" fill-opacity="0.60"/>
+  <rect x="385" y="250" width="30" height="22" rx="6" fill="#6366f1" fill-opacity="0.45"/>
+  <rect x="425" y="250" width="30" height="22" rx="6" fill="#6366f1" fill-opacity="0.30"/>
+  <rect x="510" y="96" width="170" height="196" rx="14" fill="url(#cardk8sclusterprov)" stroke="#ffffff" stroke-width="1" opacity="0.9" stroke-opacity="0.12"/>
+  <polygon points="595.00,122.00 624.71,136.31 632.05,168.46 611.49,194.24 578.51,194.24 557.95,168.46 565.29,136.31" fill="#6366f1"/>
+  <circle cx="595" cy="160" r="16.0" fill="none" stroke="#1e1b4b" stroke-width="3.8"/>
+  <line x1="595.0" y1="152.4" x2="595.0" y2="134.2" stroke="#1e1b4b" stroke-width="3.0" stroke-linecap="round"/>
+  <line x1="600.9" y1="155.3" x2="615.2" y2="143.9" stroke="#1e1b4b" stroke-width="3.0" stroke-linecap="round"/>
+  <line x1="602.4" y1="161.7" x2="620.2" y2="165.7" stroke="#1e1b4b" stroke-width="3.0" stroke-linecap="round"/>
+  <line x1="598.3" y1="166.8" x2="606.2" y2="183.3" stroke="#1e1b4b" stroke-width="3.0" stroke-linecap="round"/>
+  <line x1="591.7" y1="166.8" x2="583.8" y2="183.3" stroke="#1e1b4b" stroke-width="3.0" stroke-linecap="round"/>
+  <line x1="587.6" y1="161.7" x2="569.8" y2="165.7" stroke="#1e1b4b" stroke-width="3.0" stroke-linecap="round"/>
+  <line x1="589.1" y1="155.3" x2="574.8" y2="143.9" stroke="#1e1b4b" stroke-width="3.0" stroke-linecap="round"/>
+  <circle cx="595" cy="160" r="5.3" fill="#1e1b4b"/>
+  <text x="595" y="228" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="800">Shared Services</text>
+  <rect x="540" y="250" width="30" height="22" rx="6" fill="#6366f1" fill-opacity="0.60"/>
+  <rect x="580" y="250" width="30" height="22" rx="6" fill="#6366f1" fill-opacity="0.45"/>
+  <rect x="620" y="250" width="30" height="22" rx="6" fill="#6366f1" fill-opacity="0.30"/>
+  <line x1="180" y1="318" x2="620" y2="318" stroke="#a5b4fc" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="5 5"/>
+  <rect x="0" y="330" width="800" height="150" fill="url(#fadek8sclusterprov)"/>
+  <rect x="40" y="40" width="187" height="28" rx="14" fill="#6366f1" fill-opacity="0.18" stroke="#6366f1" stroke-opacity="0.55"/>
+  <circle cx="54" cy="54" r="3.5" fill="#a5b4fc"/>
+  <text x="64" y="54.5" dominant-baseline="central" fill="#a5b4fc" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4">AKS · HELM · FLUX</text>
+  <text x="400" y="368" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="27" font-weight="800" letter-spacing="-0.3">Kubernetes Cluster Provisioning</text>
+  <rect x="276.2" y="394" width="43.6" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="298.0" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#a5b4fc" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">AKS</text>
+  <rect x="329.8" y="394" width="50.8" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="355.2" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#a5b4fc" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Helm</text>
+  <rect x="390.6" y="394" width="72.4" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="426.8" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#a5b4fc" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Flux CD</text>
+  <rect x="473.0" y="394" width="50.8" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="498.4" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#a5b4fc" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">RBAC</text>
 </svg>

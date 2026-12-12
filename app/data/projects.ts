@@ -1,5 +1,12 @@
+export type ProjectArea = "cloud" | "ai" | "embedded" | "hardware" | "apps";
+
+export type ProjectPost = { title: string; url: string; date?: string };
+
 export const projectsData: {
   title: string;
+  area: ProjectArea;
+  featured?: boolean;
+  posts?: ProjectPost[];
   duration?: string;
   associatedWith?: string;
   description: string;
@@ -9,6 +16,7 @@ export const projectsData: {
 }[] = [
   {
     title: "K8s Network DaemonSet Scanner & Spidermap",
+    area: "cloud",
     duration: "2025 - Present",
     associatedWith: "Sitecore",
     description: "Designed a DaemonSet to continuously scan the network quality of every service and pod across a Kubernetes cluster. Generates a real-time spidermap for visualizing service topology and debugging connectivity, latency, and health of services from the internet.",
@@ -17,6 +25,7 @@ export const projectsData: {
   },
   {
     title: "K8s Network Optimization DaemonSet",
+    area: "cloud",
     duration: "2025 - Present",
     associatedWith: "Sitecore",
     description: "Optimized a DaemonSet for network performance in large-scale production-grade Kubernetes clusters. Tuned kernel networking parameters, reduced inter-pod latency, and improved throughput across hundreds of nodes in Sitecore's production AKS environment.",
@@ -25,6 +34,7 @@ export const projectsData: {
   },
   {
     title: "AKS & Flux Upgrades — 65+ Production Clusters",
+    area: "cloud",
     duration: "2025 - 2026",
     associatedWith: "Sitecore",
     description: "Orchestrated rolling upgrades of 65+ production Kubernetes clusters from AKS 1.31 → 1.33 with Flux 2.6.x in 2025, and from AKS 1.33 → 1.34 with Flux 2.7.x in 2026. Maintained zero-downtime delivery across Sitecore's global multi-cluster estate.",
@@ -33,6 +43,7 @@ export const projectsData: {
   },
   {
     title: "K8s Cluster Provisioning — Sitecore Contenthub, XM Cloud & Shared Services",
+    area: "cloud",
     duration: "2025 - Present",
     associatedWith: "Sitecore",
     description: "Provisioned and configured dedicated Kubernetes clusters on Azure AKS for Sitecore Contenthub, XM Cloud, and shared services platforms. Handled namespace design, RBAC, networking policies, ingress, and GitOps bootstrapping with Flux.",
@@ -41,6 +52,7 @@ export const projectsData: {
   },
   {
     title: "Azure Resource Provisioning for Clusters & Automations",
+    area: "cloud",
     duration: "2025 - Present",
     associatedWith: "Sitecore",
     description: "Created and managed Azure resources supporting Kubernetes clusters and various automation workloads, including Virtual Networks, Managed Identities, Azure Automation Accounts, DNS zones, and monitoring infrastructure across multiple subscriptions.",
@@ -49,6 +61,7 @@ export const projectsData: {
   },
   {
     title: "Quota Prediction AI Agent",
+    area: "ai",
     duration: "2025 - Present",
     associatedWith: "Sitecore",
     description: "Built a hybrid AI agent that combines mathematical time-series forecasting (statistical models, trend analysis) with LLM-based reasoning to predict Azure quota consumption. Provides proactive alerts and recommendations before quota limits are breached in production clusters.",
@@ -57,6 +70,7 @@ export const projectsData: {
   },
   {
     title: "JIRA Automation — Orphaned Azure Resource Detection",
+    area: "cloud",
     duration: "2025 - Present",
     associatedWith: "Sitecore",
     description: "Developed an automation pipeline that scans Azure subscriptions for orphaned or unattached resources (unlinked disks, unused IPs, detached NICs, stale resource groups). Automatically creates structured JIRA tickets with resource metadata and cost impact for engineering teams to act on.",
@@ -65,6 +79,7 @@ export const projectsData: {
   },
   {
     title: "Unified Prometheus Exporters Repository",
+    area: "cloud",
     duration: "2025 - Present",
     associatedWith: "Sitecore",
     description: "Consolidated cloud platform-specific Prometheus exporters (AKS node metrics, Azure service metrics, Flux health, custom SLI exporters) into a single unified repository. Standardized exporter configuration, Helm chart deployment, and Grafana dashboard integration across all Sitecore clusters.",
@@ -73,6 +88,7 @@ export const projectsData: {
   },
   {
     title: "Quota Exporter — Rust Rewrite",
+    area: "cloud",
     duration: "2026",
     associatedWith: "Sitecore",
     description: "Ported the Azure quota exporter to Rust, cutting memory use by 82% and nearly doubling scan speed.",
@@ -81,6 +97,7 @@ export const projectsData: {
   },
   {
     title: "Infrastructure Security — Wiz Rollout & CVE Remediation",
+    area: "cloud",
     duration: "2026",
     associatedWith: "Sitecore",
     description: "Deploying Wiz scanners and migrating infrastructure services to WizOS. Led patching of AKS node pools, kernels, servers and VMs for a wave of recent CVEs, planning and running the CAB approvals for each change and advising the security team on infrastructure security decisions.",
@@ -89,6 +106,7 @@ export const projectsData: {
   },
   {
     title: "IaC with Terraform — Azure Infrastructure & Migration",
+    area: "cloud",
     duration: "2025 - Present",
     associatedWith: "Sitecore",
     description: "Adopted Infrastructure-as-Code using Terraform and Terraform Cloud (TFC) to provision and manage Azure resources including Subscriptions, Service Principals, Key Vaults, VNets, and RBAC. Led migration of manually created legacy resources into Terraform state with import workflows and drift detection.",
@@ -97,6 +115,8 @@ export const projectsData: {
   },
   {
     title: "KubeSage — AI SRE & FinOps Agent for Kubernetes",
+    area: "ai",
+    featured: true,
     duration: "Oct 2026 - Present",
     description: "An AI SRE team for Kubernetes. Allocates cluster cost by namespace, workload and team; right-sizes workloads from 30 days of usage, adds proactive KEDA autoscaling and picks cheaper node SKUs; and diagnoses live incidents with small-model sub-agents and a larger reasoning model. Every fix ships as a reviewable git commit, and a cost-aware router meters each model call. Deployable with Helm, Argo CD or Flux. Built for the Meta Global AI Developer Hackathon.",
     skills: ["Python", "Kubernetes", "KEDA", "Agentic AI", "LLM", "Helm", "FinOps"],
@@ -105,6 +125,8 @@ export const projectsData: {
   },
   {
     title: "XDNA1 NPU Suite — Ubuntu Support for AMD Ryzen AI NPUs",
+    area: "ai",
+    featured: true,
     duration: "Oct 2026 - Present",
     description: "Tooling for the first-generation AMD XDNA NPU (Ryzen 8000G) on Ubuntu: a C++ telemetry header, an NPU panel for btop, a Rust TUI monitor, a staged XRT installer, and a daemon that runs face-embedding models on the NPU for Frigate (ArcFace at 127 ms p50). Passed a 10-minute burn test with 6.3M runs and zero errors on a Ryzen 5 8600G.",
     skills: ["Rust", "C++", "Linux", "AMD XDNA", "XRT", "Edge AI"],
@@ -113,6 +135,7 @@ export const projectsData: {
   },
   {
     title: "Frigate Android",
+    area: "apps",
     duration: "May 2026 - Present",
     description: "Native Android NVR viewer and recorder for Frigate cameras: live RTSP viewing, on-device motion detection ported from Frigate, motion-triggered recording to local storage, full YAML configuration and a small HTTP API, all in a foreground service with no cloud dependency. Derives stream counts and frame rates from the device's hardware at runtime so it runs on old phones and tablets.",
     skills: ["Kotlin", "Jetpack Compose", "Android", "RTSP", "Frigate NVR"],
@@ -121,6 +144,8 @@ export const projectsData: {
   },
   {
     title: "Android RTSP CCTV App",
+    area: "apps",
+    featured: true,
     duration: "Jan 2026 - Present",
     description: "Open-source Kotlin app that turns a spare Android phone into a private, standards-based security camera. Runs an RTSP server with hardware-accelerated H.264, H.265/HEVC and AV1, a web dashboard and HTTP API, on-device motion and person/animal detection with MediaPipe, and adaptive quality when the phone runs hot or low on battery. Works with VLC, OBS, Frigate, Home Assistant and any NVR — no cloud, no account. Released as v1.1.x, with 20 stars on GitHub.",
     skills: ["Kotlin", "Android", "RTSP", "MediaPipe", "Computer Vision", "Networking"],
@@ -129,6 +154,7 @@ export const projectsData: {
   },
   {
     title: "zekALS Android",
+    area: "apps",
     duration: "Sep 2026 - Present",
     description: "Mobile companion to zekALS, an assistive communication system for people living with ALS. Message editor, phrase boards, offline speech with installed Android voices, single-switch scanning and large accessible controls, with language packs including Sinhala. An optional Vision build adds camera gaze input using MediaPipe on a C++/JNI core. No internet permission and no conversation logging.",
     skills: ["Java", "Android", "C++", "JNI", "MediaPipe", "Accessibility"],
@@ -137,12 +163,16 @@ export const projectsData: {
   },
   {
     title: "Sensyte ESM",
+    area: "embedded",
+    duration: "Jun 2026 - Present",
+    associatedWith: "Sensyte",
     description: "Firmware and tooling for Sensyte ESM devices: ESP-IDF firmware for the ESP32-S3, a config access-point web UI, and an OTA update server on Cloudflare Pages with a browser USB flasher that provisions and recovers boards with no toolchain.",
     skills: ["ESP32-S3", "ESP-IDF", "OTA", "Web Serial", "Cloudflare Pages"],
     images: ["/images/projects/sensyte-esm.svg"]
   },
   {
     title: "BlueAudio Puck — ESP32 Bluetooth Audio Receiver",
+    area: "embedded",
     duration: "Aug 2026",
     description: "Pocket-sized receiver that turns wired headphones wireless. An ESP32 runs as an A2DP sink with SBC decode, a five-band parametric EQ and AVRCP control, and outputs I²S audio to a PCM5102A DAC and headphone amp. Includes an OLED status screen, Li-po battery gauge, frequency scaling and deep sleep on idle. Built on ESP-IDF v5.5.",
     skills: ["ESP32", "ESP-IDF", "Bluetooth A2DP", "I2S", "DSP", "C"],
@@ -151,6 +181,7 @@ export const projectsData: {
   },
   {
     title: "Luckfox Pico Max — NPU Edge Camera & ESP32-C6 Wi-Fi",
+    area: "ai",
     duration: "Oct 2026 - Present",
     description: "Edge camera platform on the Luckfox Pico Max (RV1106). Benchmarked its NPU with RKNN (YOLOv5 at 640 in 81 ms) alongside the hardware H.264/H.265 encoder (1296p at 39 fps). Turned an ESP32-C6 SuperMini into an ESP-Hosted-Linux Wi-Fi/BLE co-processor over SDIO, giving the board a native wlan0, with firmware, device tree, kernel module and a watchdog boot service; soak-tested for nearly two hours with zero Wi-Fi drops.",
     skills: ["Embedded Linux", "RKNN", "NPU", "ESP32-C6", "SDIO", "Device Tree"],
@@ -159,6 +190,7 @@ export const projectsData: {
   },
   {
     title: "Solar + SuperCap IOT sensors",
+    area: "embedded",
     duration: "May 2025 - Sep 2025",
     description: "Design and implement Agrisensors/Industrial sensors that work in intense environment conditions with Solar power. Uses deep sleep for ultra-low power operation. Open-source project sponsored by VolfPack Energy.",
     skills: ["C (Programming Language)", "ESP32 Microcontrollers", "KiCAD", "Solar Power", "IoT"],
@@ -166,6 +198,7 @@ export const projectsData: {
   },
   {
     title: "ESP32 Web Debugger (Pure ESP-IDF)",
+    area: "embedded",
     duration: "Jun 2025 - Present",
     description: "Web-based GPIO, PWM, oscilloscope, UART and I2C debugger plus a hardware benchmark suite (CPU, RAM, flash, crypto, RTOS, Wi-Fi) for the ESP32 family, written in pure ESP-IDF v5.3 with no Arduino. One source tree builds for every Wi-Fi capable ESP32 variant and adapts the UI and benchmarks to each chip's capabilities.",
     skills: ["ESP-IDF", "ESP32", "C", "Embedded Web Server", "FreeRTOS"],
@@ -174,6 +207,7 @@ export const projectsData: {
   },
   {
     title: "STM32 Solar GSM AgriSensor",
+    area: "embedded",
     duration: "May 2025",
     description: "Open-source, solar-powered agricultural sensor built on an STM32 Blue Pill and a SIM800L GSM module. DIP-switch-selected sensors (temperature, humidity, soil moisture, gas), periodic and averaged SMS reports stamped with network time, remote control by SMS, and flash-emulated persistent counters for low-power field deployments.",
     skills: ["STM32", "C++", "GSM", "IoT", "Low Power"],
@@ -182,6 +216,7 @@ export const projectsData: {
   },
   {
     title: "Li-Ion BMS",
+    area: "hardware",
     duration: "Jan 2025 - Aug 2025",
     associatedWith: "Renewaa Energy",
     description: "Design and develop the hardware and firmware for a microcontroller-based Battery Management System (BMS) for lithium-ion battery packs used in electric vehicles.",
@@ -190,6 +225,7 @@ export const projectsData: {
   },
   {
     title: "STM32 CAN Bridge",
+    area: "embedded",
     duration: "Mar 2025 - May 2025",
     associatedWith: "Renewaa Energy",
     description: "Designed a CAN bridge to mask and translate CAN messages from automotive components (BMS, Headunit, Odometer). Includes JTAG-based firmware flashing and dumping using OPENOCD and STlink.",
@@ -199,6 +235,7 @@ export const projectsData: {
   },
   {
     title: "DevOps Architecture",
+    area: "cloud",
     duration: "Dec 2024 - Jan 2026",
     associatedWith: "Renewaa Energy",
     description: "Creating and developing highly automated CI/CD pipelines and tests for all software and embedded programmes within our GitHub organisation. Deploy web apps and services using pipelines to GoDaddy, EC2 instances, building Docker images for K8s expansion, and automated testing pipelines. Cut development and deployment times from days to minutes.",
@@ -207,6 +244,7 @@ export const projectsData: {
   },
   {
     title: "Wifi Roller Gate Controller",
+    area: "embedded",
     duration: "Mar 2025",
     description: "Designed and built a WiFi-enabled roller gate controller using ESP32, enabling remote operation via a web UI. Includes prototype hardware and custom firmware.",
     skills: ["Arduino", "ESP32 Microcontrollers", "WiFi", "Embedded C", "KiCAD"],
@@ -214,6 +252,8 @@ export const projectsData: {
   },
   {
     title: "ESP32-H2 Supermini KiCad Library & Zigbee Sensor Board",
+    area: "hardware",
+    featured: true,
     duration: "Feb 2025 - Mar 2025",
     description: "KiCad symbol, footprint and 3D-model library for the ESP32-H2 Supermini module (Thread, Zigbee and Matter), with 25 stars on GitHub, plus a universal low-power Zigbee sensor board built on it in KiCad 9.",
     skills: ["KiCAD", "PCB Design", "ESP32-H2", "Zigbee", "Open Source Hardware"],
@@ -222,6 +262,7 @@ export const projectsData: {
   },
   {
     title: "Variable Power Supply",
+    area: "hardware",
     duration: "Oct 2024 - Jan 2025",
     description: "Designed a variable power supply with a 0–48V range at up to 6A, plus fixed power terminals at 12V, 5V and 3.3V (up to 3A) using off-the-shelf components.",
     skills: ["Electronic Engineering", "KiCAD", "PCB Design"],
@@ -229,6 +270,7 @@ export const projectsData: {
   },
   {
     title: "Govi.Ai Containerization and Clustering",
+    area: "cloud",
     duration: "Oct 2024 - Dec 2024",
     associatedWith: "Azend Technologies",
     description: "Containerised the Govi.ai stack (backend, frontend, database and MQTT broker) and ran it on AWS EKS, with images managed in GitHub Registry and AWS ECR. Cut infrastructure cost by about 30%.",
@@ -237,6 +279,7 @@ export const projectsData: {
   },
   {
     title: "Govi.ai Web App Deployment Pipeline",
+    area: "cloud",
     duration: "Aug 2024 - Nov 2024",
     associatedWith: "Azend Technologies",
     description: "Pipeline handling the deployment of the Govi.ai Admin and Auth Web Apps on EC2 instances. Automates environment setup, application deployment, and health monitoring on EC2.",
@@ -246,6 +289,7 @@ export const projectsData: {
   },
   {
     title: "Terraform EC2 Deployment Pipeline",
+    area: "cloud",
     duration: "Aug 2024 - Nov 2024",
     associatedWith: "Azend Technologies",
     description: "Automates deployment of EC2 instances using Terraform. Includes configuration of Elastic IPs, boot volumes, and URL setup on Route 53.",
@@ -255,6 +299,7 @@ export const projectsData: {
   },
   {
     title: "IOT Sensors - Govi.ai",
+    area: "embedded",
     duration: "Feb 2024 - Jul 2024",
     associatedWith: "Azend Technologies",
     description: "Designed and developed IoT sensors for detecting Methane, CO2 levels, and power monitoring. Custom PCB design and firmware for field deployment.",
@@ -263,6 +308,7 @@ export const projectsData: {
   },
   {
     title: "IOT Power Monitor",
+    area: "hardware",
     duration: "May 2024 - Jul 2024",
     description: "ESP8266-based IoT energy meter using HLW8012 for real-time power monitoring. Custom PCB designed in KiCAD.",
     skills: ["KiCAD", "Electronics", "ESP8266", "IoT", "Energy Monitoring"],
@@ -271,6 +317,7 @@ export const projectsData: {
   },
   {
     title: "Modbus Shield - ESP8266",
+    area: "hardware",
     duration: "May 2024 - Jun 2024",
     description: "Open-source RS485/Modbus shield for NodeMCU Amica. Designed for capturing RS485 data from BMS, inverters, and other industrial applications.",
     skills: ["KiCAD", "Electronics", "RS485", "Modbus", "ESP8266"],
@@ -279,6 +326,7 @@ export const projectsData: {
   },
   {
     title: "Inverter & BMS Protocols, Decoded",
+    area: "embedded",
     duration: "2024 - Present",
     description: "Community reference for the communication protocols of battery management systems and hybrid inverters (Seplos, Pylontech, JK, Daly, BYD and more): frame formats, field tables, scaling and captured frames over RS485, CAN and BLE, with each page marked as verified against real frames, vendor-documented or community-sourced.",
     skills: ["RS485", "CAN Bus", "Modbus", "BLE", "BMS", "Reverse Engineering"],
@@ -287,6 +335,7 @@ export const projectsData: {
   },
   {
     title: "Universal Datalogger",
+    area: "hardware",
     duration: "Jul 2023 - Dec 2025",
     description: "Ongoing project to develop a universal datalogger that receives data over RS485, RS232, and CAN, safely uploads to the cloud, and stores locally on SD card. ESP32-S3 based with OLED display.",
     skills: ["KiCAD", "Electronics", "ESP32", "RS485", "CAN Bus"],
@@ -295,6 +344,7 @@ export const projectsData: {
   },
   {
     title: "Edge Computing using FPGA with Neural Networks",
+    area: "ai",
     duration: "Feb 2023 - Feb 2024",
     associatedWith: "General Sir John Kotelawala Defence University",
     description: "Implemented an edge computing device using Kria KV260 FPGAs with deployed neural networks for general-purpose applications (object recognition, speech recognition, NLP). Optimized for low power, high performance, and low latency.",
@@ -303,6 +353,7 @@ export const projectsData: {
   },
   {
     title: "KDU TRANSMISSION",
+    area: "apps",
     duration: "Jul 2022 - Apr 2024",
     associatedWith: "General Sir John Kotelawala Defence University",
     description: "Official e-magazine and blog for IEEE ComSoc KDU. Maintained and modified the website using HTML, CSS, and JavaScript.",
@@ -311,6 +362,7 @@ export const projectsData: {
   },
   {
     title: "ESP32S3 Devkit",
+    area: "hardware",
     duration: "Jul 2023 - Jan 2024",
     associatedWith: "General Sir John Kotelawala Defence University",
     description: "ESP32-S3 MINI Devkit designed in KiCAD. Compatible with Mini, Micro, and USB-C ports. Intended as a foundation for a global datalogger platform.",
@@ -320,6 +372,7 @@ export const projectsData: {
   },
   {
     title: "IOT BMS Datalogger",
+    area: "embedded",
     duration: "Oct 2022 - Apr 2023",
     associatedWith: "Vega Innovations",
     description: "Developed an ESP32-based IoT datalogger using ESP-IDF 4.4 with MQTT, OTA updates, RTC, SPIFFS, RS485, and CAN for BMS data transmission. Reverse-engineered RS485 communication for a specific BMS brand.",
@@ -328,6 +381,7 @@ export const projectsData: {
   },
   {
     title: "EduMora Android App",
+    area: "apps",
     duration: "Jun 2022 - Mar 2023",
     associatedWith: "University of Moratuwa",
     description: "Developed an Android app using Flutter as part of the 2nd year Software Project (Team Hackstone). Companion app for the web-based Hasthiya LMS site, featuring quiz pages, course navigation, and interactive UI.",
@@ -337,6 +391,7 @@ export const projectsData: {
   },
   {
     title: "WEB: GENESIZ",
+    area: "apps",
     duration: "Aug 2022 - Dec 2022",
     associatedWith: "General Sir John Kotelawala Defence University",
     description: "Designed the official web page for the Genesiz event held by the ERIC society of KDU.",
@@ -345,6 +400,7 @@ export const projectsData: {
   },
   {
     title: "Futuristic Smart Study Table",
+    area: "hardware",
     duration: "Aug 2021 - Jun 2022",
     associatedWith: "University of Moratuwa",
     description: "1st Year ICT project — a smart study table to maximize student comfort. Features automated lighting, fan control, and alerts using ATMEGA32 microcontroller. Designed in Proteus, KiCAD, and AtmelStudio.",
@@ -353,6 +409,7 @@ export const projectsData: {
   },
   {
     title: "Bluetooth Switch Converter",
+    area: "embedded",
     duration: "Feb 2022 - May 2022",
     associatedWith: "General Sir John Kotelawala Defence University",
     description: "Commercial project to convert existing light switches to Bluetooth-controllable switches for special-abled users, without rewiring. Built with Arduino Nano, designed in EasyEDA and modeled in SOLIDWORKS.",
@@ -361,6 +418,7 @@ export const projectsData: {
   },
   {
     title: "SLIR Robotics Projects",
+    area: "embedded",
     duration: "Oct 2021 - Mar 2022",
     description: "Advanced robotics course projects including an obstacle-avoiding robot, water control system, mini goods transporter (conveyor + pneumatics), elevator control system, and home automation system.",
     skills: ["Electronic Engineering", "Git", "Arduino", "C Programming"],
@@ -369,6 +427,7 @@ export const projectsData: {
   },
   {
     title: "LPSherlock - Gas Leakage Detector",
+    area: "hardware",
     duration: "Nov 2021 - Feb 2022",
     associatedWith: "General Sir John Kotelawala Defence University",
     description: "Individual design project — a liquid petroleum gas leakage detector that automates a gas removal system when leakage is detected. Uses MQ-2 gas sensor with Arduino UNO.",
@@ -377,18 +436,21 @@ export const projectsData: {
   },
   {
     title: "RuView Human Sensing System",
+    area: "ai",
     description: "WiFi-based real-time pose estimation system. ESP32-S3 firmware, containerized Rust sensing server, and Kubernetes deployment for scalable inference.",
     skills: ["ESP32", "Rust", "Kubernetes", "Computer Vision", "WiFi"],
     images: ["/images/projects/ruview-human-sensing.svg"]
   },
   {
     title: "Energy Meter Dataloggers (ESP32S3)",
+    area: "embedded",
     description: "ESP32S3-based energy meter datalogger supporting RS485, WiFi, Ethernet, LoRa, and 4G connectivity. Built using ESP-IDF framework for robust field deployment.",
     skills: ["ESP32", "ESP-IDF", "RS485", "LoRa", "4G", "C Programming"],
     images: ["/images/projects/energy-meter-dataloggers.svg"]
   },
   {
     title: "Eye-Tracking Communication Software",
+    area: "ai",
     description: "Assistive technology software for eye-tracking-based communication, featuring calibration UI, AI-driven predictive text models, and accessible interface design.",
     skills: ["Python", "Computer Vision", "AI/ML", "Accessibility", "UI Design"],
     images: ["/images/projects/eye-tracking-communication.svg"]
