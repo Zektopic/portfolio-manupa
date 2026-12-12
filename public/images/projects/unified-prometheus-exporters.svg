@@ -1,50 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" role="img" aria-label="Unified Prometheus exporters repository">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#1a0f00"/>
-      <stop offset="100%" style="stop-color:#2d1500"/>
+    <linearGradient id="bgunifiedprometh" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#170a04"/>
+      <stop offset="1" stop-color="#431a08"/>
     </linearGradient>
+    <radialGradient id="glowunifiedprometh" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f97316" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardunifiedprometh" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="fadeunifiedprometh" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#431a08" stop-opacity="0"/>
+      <stop offset="1" stop-color="#431a08" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="areaunifiedprometh" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f97316" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#f97316" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dotsunifiedprometh" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
   </defs>
-  <rect width="100%" height="100%" fill="url(#bg)"/>
-  <!-- Prometheus flame icon (simplified) -->
-  <g transform="translate(370,50)" opacity="0.2">
-    <path d="M30,90 C10,70 5,50 20,30 C15,50 30,55 25,40 C35,55 45,50 40,30 C55,50 50,70 30,90Z" fill="#E6522C"/>
-  </g>
-  <!-- Metrics visualization -->
-  <g>
-    <!-- Bars chart -->
-    <rect x="120" y="300" width="30" height="80" fill="#E6522C" opacity="0.7" rx="3"/>
-    <rect x="160" y="260" width="30" height="120" fill="#E6522C" opacity="0.7" rx="3"/>
-    <rect x="200" y="220" width="30" height="160" fill="#E6522C" opacity="0.8" rx="3"/>
-    <rect x="240" y="250" width="30" height="130" fill="#E6522C" opacity="0.7" rx="3"/>
-    <rect x="280" y="230" width="30" height="150" fill="#E6522C" opacity="0.6" rx="3"/>
-    <!-- Line chart -->
-    <polyline points="350,280 390,240 430,260 470,200 510,220 550,180 590,200 630,170" fill="none" stroke="#E6522C" stroke-width="2.5" opacity="0.8"/>
-    <g fill="#E6522C" opacity="0.9">
-      <circle cx="350" cy="280" r="4"/><circle cx="390" cy="240" r="4"/>
-      <circle cx="430" cy="260" r="4"/><circle cx="470" cy="200" r="4"/>
-      <circle cx="510" cy="220" r="4"/><circle cx="550" cy="180" r="4"/>
-      <circle cx="590" cy="200" r="4"/><circle cx="630" cy="170" r="4"/>
-    </g>
-    <!-- X-axis -->
-    <line x1="100" y1="385" x2="700" y2="385" stroke="#ffffff" stroke-width="0.8" opacity="0.2"/>
-  </g>
-  <!-- Exporter boxes -->
-  <rect x="100" y="120" width="110" height="48" rx="6" fill="#E6522C" fill-opacity="0.15" stroke="#E6522C" stroke-width="1"/>
-  <text x="155" y="148" text-anchor="middle" dominant-baseline="middle" fill="#fdba74" font-family="system-ui,sans-serif" font-size="10">AKS Exporter</text>
-  <rect x="230" y="120" width="110" height="48" rx="6" fill="#E6522C" fill-opacity="0.15" stroke="#E6522C" stroke-width="1"/>
-  <text x="285" y="148" text-anchor="middle" dominant-baseline="middle" fill="#fdba74" font-family="system-ui,sans-serif" font-size="10">Node Exporter</text>
-  <rect x="360" y="120" width="110" height="48" rx="6" fill="#E6522C" fill-opacity="0.15" stroke="#E6522C" stroke-width="1"/>
-  <text x="415" y="148" text-anchor="middle" dominant-baseline="middle" fill="#fdba74" font-family="system-ui,sans-serif" font-size="10">Azure Metrics</text>
-  <rect x="490" y="120" width="110" height="48" rx="6" fill="#E6522C" fill-opacity="0.15" stroke="#E6522C" stroke-width="1"/>
-  <text x="545" y="148" text-anchor="middle" dominant-baseline="middle" fill="#fdba74" font-family="system-ui,sans-serif" font-size="10">Custom Exporters</text>
-  <!-- Prometheus badge -->
-  <rect x="20" y="16" width="160" height="28" rx="6" fill="#E6522C" opacity="0.9"/>
-  <text x="100" y="34" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="system-ui,sans-serif" font-size="11" font-weight="700">🔥 PROMETHEUS</text>
-  <!-- Kubernetes badge -->
-  <rect x="620" y="16" width="160" height="28" rx="6" fill="#326CE5" opacity="0.9"/>
-  <text x="700" y="34" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="system-ui,sans-serif" font-size="11" font-weight="700">⎈  KUBERNETES</text>
-  <!-- Title -->
-  <text x="400" y="430" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="system-ui,sans-serif" font-size="17" font-weight="700">Unified Prometheus Exporters Repo</text>
-  <text x="400" y="454" text-anchor="middle" dominant-baseline="middle" fill="#fdba74" font-family="system-ui,sans-serif" font-size="11">Cloud Platform Specific · AKS · Azure · Custom Metrics</text>
+  <rect width="800" height="480" fill="url(#bgunifiedprometh)"/>
+  <rect width="800" height="480" fill="url(#dotsunifiedprometh)"/>
+  <circle cx="400" cy="200" r="260" fill="url(#glowunifiedprometh)" opacity="0.6"/>
+  <rect x="110" y="98" width="150" height="40" rx="10" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.14"/>
+  <circle cx="130" cy="118" r="5" fill="#f97316"/>
+  <text x="144" y="118" text-anchor="start" dominant-baseline="central" fill="#e2e8f0" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700">AKS_exporter</text>
+  <path d="M262 118 C320 118 330 200 372 200" fill="none" stroke="#f97316" stroke-width="2" opacity="0.7"/>
+  <rect x="110" y="152" width="150" height="40" rx="10" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.14"/>
+  <circle cx="130" cy="172" r="5" fill="#f97316"/>
+  <text x="144" y="172" text-anchor="start" dominant-baseline="central" fill="#e2e8f0" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700">node_exporter</text>
+  <path d="M262 172 C320 172 330 200 372 200" fill="none" stroke="#f97316" stroke-width="2" opacity="0.7"/>
+  <rect x="110" y="206" width="150" height="40" rx="10" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.14"/>
+  <circle cx="130" cy="226" r="5" fill="#f97316"/>
+  <text x="144" y="226" text-anchor="start" dominant-baseline="central" fill="#e2e8f0" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700">Azure_exporter</text>
+  <path d="M262 226 C320 226 330 200 372 200" fill="none" stroke="#f97316" stroke-width="2" opacity="0.7"/>
+  <rect x="110" y="260" width="150" height="40" rx="10" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.14"/>
+  <circle cx="130" cy="280" r="5" fill="#f97316"/>
+  <text x="144" y="280" text-anchor="start" dominant-baseline="central" fill="#e2e8f0" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700">custom_exporter</text>
+  <path d="M262 280 C320 280 330 200 372 200" fill="none" stroke="#f97316" stroke-width="2" opacity="0.7"/>
+  <circle cx="420" cy="200" r="48" fill="#f97316"/>
+  <path d="M420 166 C 440 186 446 196 438 214 C 434 204 428 200 424 198 C 428 210 422 220 420 226 C 416 220 410 210 414 198 C 410 202 404 206 402 214 C 394 196 400 186 420 166 Z" fill="#431a08"/>
+  <rect x="398" y="230" width="44" height="6" rx="3" fill="#431a08"/>
+  <line x1="470" y1="200" x2="512" y2="200" stroke="#f97316" stroke-width="2" stroke-linecap="round" opacity="0.85"/><polygon points="512,200 503.9,203.9 503.9,196.1" fill="#f97316" opacity="0.85"/>
+  <rect x="518" y="110" width="190" height="180" rx="14" fill="url(#cardunifiedprometh)" stroke="#ffffff" stroke-width="1" opacity="0.9" stroke-opacity="0.12"/>
+  <text x="538" y="132" text-anchor="start" dominant-baseline="central" fill="#e2e8f0" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700">dashboards</text>
+  <rect x="540" y="232" width="16" height="40" rx="4" fill="#f97316" fill-opacity="0.45"/>
+  <rect x="566" y="202" width="16" height="70" rx="4" fill="#f97316" fill-opacity="0.54"/>
+  <rect x="592" y="220" width="16" height="52" rx="4" fill="#f97316" fill-opacity="0.63"/>
+  <rect x="618" y="176" width="16" height="96" rx="4" fill="#f97316" fill-opacity="0.72"/>
+  <rect x="644" y="192" width="16" height="80" rx="4" fill="#f97316" fill-opacity="0.81"/>
+  <rect x="670" y="162" width="16" height="110" rx="4" fill="#f97316" fill-opacity="0.90"/>
+  <rect x="0" y="330" width="800" height="150" fill="url(#fadeunifiedprometh)"/>
+  <rect x="40" y="40" width="267" height="28" rx="14" fill="#f97316" fill-opacity="0.18" stroke="#f97316" stroke-opacity="0.55"/>
+  <circle cx="54" cy="54" r="3.5" fill="#fdba74"/>
+  <text x="64" y="54.5" dominant-baseline="central" fill="#fdba74" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4">PROMETHEUS · OBSERVABILITY</text>
+  <text x="400" y="368" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="27" font-weight="800" letter-spacing="-0.3">Unified Prometheus Exporters</text>
+  <rect x="258.2" y="394" width="94.0" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="305.2" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#fdba74" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Prometheus</text>
+  <rect x="362.2" y="394" width="36.4" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="380.4" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#fdba74" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Go</text>
+  <rect x="408.6" y="394" width="50.8" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="434.0" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#fdba74" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Helm</text>
+  <rect x="469.4" y="394" width="72.4" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="505.6" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#fdba74" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Grafana</text>
 </svg>
