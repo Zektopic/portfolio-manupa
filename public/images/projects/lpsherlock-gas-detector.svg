@@ -1,5 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
-  <rect width="100%" height="100%" fill="#dc2626"/>
-  <text x="50%" y="42%" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="system-ui,sans-serif" font-size="16" font-weight="700">LPSherlock Gas Detector</text>
-  <text x="50%" y="58%" text-anchor="middle" dominant-baseline="middle" fill="rgba(255,255,255,0.6)" font-family="system-ui,sans-serif" font-size="12">Replace with project screenshot or photo</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" role="img" aria-label="LPSherlock Gas Detector">
+  <defs>
+    <linearGradient id="bglpsherlockga" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c0714"/>
+      <stop offset="1" stop-color="#3f0c25"/>
+    </linearGradient>
+    <radialGradient id="glowlpsherlockga" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f43f5e" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#f43f5e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardlpsherlockga" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="fadelpsherlockga" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3f0c25" stop-opacity="0"/>
+      <stop offset="1" stop-color="#3f0c25" stop-opacity="0.95"/>
+    </linearGradient>
+    <pattern id="dotslpsherlockga" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="480" fill="url(#bglpsherlockga)"/>
+  <rect width="800" height="480" fill="url(#dotslpsherlockga)"/>
+  <circle cx="400" cy="200" r="260" fill="url(#glowlpsherlockga)" opacity="0.6"/>
+  <rect x="120" y="150" width="110" height="170" rx="40" fill="#dc2626"/>
+  <rect x="150" y="120" width="50" height="40" rx="10" fill="#94a3b8"/>
+  <rect x="160" y="108" width="30" height="16" rx="4" fill="#64748b"/>
+  <text x="175" y="240" text-anchor="middle" dominant-baseline="central" fill="#fff" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="22" font-weight="900">LPG</text>
+  <path d="M250,170 q10,-14 0,-28 q-10,-14 0,-28" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+  <path d="M268,176 q10,-14 0,-28 q-10,-14 0,-28" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+  <path d="M286,182 q10,-14 0,-28 q-10,-14 0,-28" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.39999999999999997"/>
+  <path d="M304,188 q10,-14 0,-28 q-10,-14 0,-28" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.29999999999999993"/>
+  <circle cx="420" cy="200" r="50" fill="#94a3b8" stroke="#e2e8f0" stroke-width="3"/>
+  <line x1="398" y1="175" x2="398" y2="225" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+  <line x1="409" y1="175" x2="409" y2="225" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+  <line x1="420" y1="175" x2="420" y2="225" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+  <line x1="431" y1="175" x2="431" y2="225" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+  <line x1="442" y1="175" x2="442" y2="225" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+  <text x="420" y="275" text-anchor="middle" dominant-baseline="central" fill="#fda4af" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="800">MQ-2</text>
+  <path d="M469,151 A70,70 0 0 1 469,249" fill="none" stroke="#fbbf24" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+  <path d="M483,137 A90,90 0 0 1 483,263" fill="none" stroke="#fbbf24" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+  <circle cx="640" cy="200" r="62" fill="#0f172a" stroke="#94a3b8" stroke-width="4"/>
+  <path d="M640,200 q20.0,32.8 45.1,16.4" fill="none" stroke="#f43f5e" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M640,200 q-32.8,20.0 -16.4,45.1" fill="none" stroke="#f43f5e" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M640,200 q-20.0,-32.8 -45.1,-16.4" fill="none" stroke="#f43f5e" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M640,200 q32.8,-20.0 16.4,-45.1" fill="none" stroke="#f43f5e" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="640" cy="200" r="10" fill="#e2e8f0"/>
+  <rect x="0" y="330" width="800" height="150" fill="url(#fadelpsherlockga)"/>
+  <rect x="40" y="40" width="178" height="28" rx="14" fill="#f43f5e" fill-opacity="0.18" stroke="#f43f5e" stroke-opacity="0.55"/>
+  <circle cx="54" cy="54" r="3.5" fill="#fda4af"/>
+  <text x="64" y="54.5" dominant-baseline="central" fill="#fda4af" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4">SAFETY · ARDUINO</text>
+  <text x="400" y="368" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="27" font-weight="800" letter-spacing="-0.3">LPSherlock Gas Detector</text>
+  <rect x="243.8" y="394" width="101.2" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="294.4" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#fda4af" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Arduino UNO</text>
+  <rect x="355.0" y="394" width="50.8" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="380.4" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#fda4af" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">MQ-2</text>
+  <rect x="415.8" y="394" width="72.4" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="452.0" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#fda4af" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Proteus</text>
+  <rect x="498.2" y="394" width="58.0" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="527.2" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#fda4af" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">KiCad</text>
 </svg>

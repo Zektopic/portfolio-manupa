@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" role="img" aria-label="Solar GSM AgriSensor">
+  <defs>
+    <linearGradient id="bgstm32solargs" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#04130c"/>
+      <stop offset="1" stop-color="#0a2e1d"/>
+    </linearGradient>
+    <radialGradient id="glowstm32solargs" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#10b981" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardstm32solargs" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="fadestm32solargs" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a2e1d" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0a2e1d" stop-opacity="0.95"/>
+    </linearGradient>
+    <pattern id="dotsstm32solargs" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="480" fill="url(#bgstm32solargs)"/>
+  <rect width="800" height="480" fill="url(#dotsstm32solargs)"/>
+  <circle cx="400" cy="200" r="260" fill="url(#glowstm32solargs)" opacity="0.6"/>
+  <circle cx="150" cy="125" r="36" fill="#fbbf24" opacity="0.15"/>
+  <circle cx="150" cy="125" r="22" fill="#fbbf24"/>
+  <line x1="180" y1="125" x2="188" y2="125" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/>
+  <line x1="171.213" y1="146.213" x2="176.87" y2="151.87" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/>
+  <line x1="150" y1="155" x2="150" y2="163" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/>
+  <line x1="128.787" y1="146.213" x2="123.13" y2="151.87" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/>
+  <line x1="120" y1="125" x2="112" y2="125" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/>
+  <line x1="128.787" y1="103.787" x2="123.13" y2="98.1299" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/>
+  <line x1="150" y1="95" x2="150" y2="87" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/>
+  <line x1="171.213" y1="103.787" x2="176.87" y2="98.1299" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="114,200 234,200 220,270 100,270" fill="#1d4ed8" stroke="#93c5fd" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="144" y1="200" x2="130" y2="270" stroke="#93c5fd" stroke-width="1.2" stroke-linecap="round" opacity="0.8"/>
+  <line x1="174" y1="200" x2="160" y2="270" stroke="#93c5fd" stroke-width="1.2" stroke-linecap="round" opacity="0.8"/>
+  <line x1="204" y1="200" x2="190" y2="270" stroke="#93c5fd" stroke-width="1.2" stroke-linecap="round" opacity="0.8"/>
+  <line x1="109.333" y1="223.333" x2="229.333" y2="223.333" stroke="#93c5fd" stroke-width="1.2" stroke-linecap="round" opacity="0.8"/>
+  <line x1="104.667" y1="246.667" x2="224.667" y2="246.667" stroke="#93c5fd" stroke-width="1.2" stroke-linecap="round" opacity="0.8"/>
+  <line x1="165" y1="275" x2="165" y2="315" stroke="#94a3b8" stroke-width="5" stroke-linecap="round"/>
+  <line x1="240" y1="235" x2="282.8" y2="235" stroke="#a7f3d0" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="290,235 281,230.05 281,239.95" fill="#a7f3d0"/>
+  <rect x="300" y="170" width="170" height="70" rx="8" fill="#1d4ed8" stroke="#93c5fd" stroke-width="2"/>
+  <circle cx="312" cy="180" r="2.6" fill="#fbbf24"/>
+  <circle cx="312" cy="230" r="2.6" fill="#fbbf24"/>
+  <circle cx="322" cy="180" r="2.6" fill="#fbbf24"/>
+  <circle cx="322" cy="230" r="2.6" fill="#fbbf24"/>
+  <circle cx="332" cy="180" r="2.6" fill="#fbbf24"/>
+  <circle cx="332" cy="230" r="2.6" fill="#fbbf24"/>
+  <circle cx="342" cy="180" r="2.6" fill="#fbbf24"/>
+  <circle cx="342" cy="230" r="2.6" fill="#fbbf24"/>
+  <circle cx="352" cy="180" r="2.6" fill="#fbbf24"/>
+  <circle cx="352" cy="230" r="2.6" fill="#fbbf24"/>
+  <circle cx="362" cy="180" r="2.6" fill="#fbbf24"/>
+  <circle cx="362" cy="230" r="2.6" fill="#fbbf24"/>
+  <circle cx="372" cy="180" r="2.6" fill="#fbbf24"/>
+  <circle cx="372" cy="230" r="2.6" fill="#fbbf24"/>
+  <circle cx="382" cy="180" r="2.6" fill="#fbbf24"/>
+  <circle cx="382" cy="230" r="2.6" fill="#fbbf24"/>
+  <circle cx="392" cy="180" r="2.6" fill="#fbbf24"/>
+  <circle cx="392" cy="230" r="2.6" fill="#fbbf24"/>
+  <circle cx="402" cy="180" r="2.6" fill="#fbbf24"/>
+  <circle cx="402" cy="230" r="2.6" fill="#fbbf24"/>
+  <circle cx="412" cy="180" r="2.6" fill="#fbbf24"/>
+  <circle cx="412" cy="230" r="2.6" fill="#fbbf24"/>
+  <circle cx="422" cy="180" r="2.6" fill="#fbbf24"/>
+  <circle cx="422" cy="230" r="2.6" fill="#fbbf24"/>
+  <circle cx="432" cy="180" r="2.6" fill="#fbbf24"/>
+  <circle cx="432" cy="230" r="2.6" fill="#fbbf24"/>
+  <circle cx="442" cy="180" r="2.6" fill="#fbbf24"/>
+  <circle cx="442" cy="230" r="2.6" fill="#fbbf24"/>
+  <circle cx="452" cy="180" r="2.6" fill="#fbbf24"/>
+  <circle cx="452" cy="230" r="2.6" fill="#fbbf24"/>
+  <circle cx="462" cy="180" r="2.6" fill="#fbbf24"/>
+  <circle cx="462" cy="230" r="2.6" fill="#fbbf24"/>
+  <rect x="360" y="190" width="40" height="30" rx="4" fill="#0b1220"/>
+  <text x="380" y="205" text-anchor="middle" dominant-baseline="central" fill="#cbd5e1" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" font-weight="700">STM32</text>
+  <rect x="300" y="252" width="110" height="44" rx="6" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+  <text x="355" y="274" text-anchor="middle" dominant-baseline="central" fill="#a7f3d0" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700">SIM800L</text>
+  <line x1="410" y1="274" x2="470" y2="274" stroke="#a7f3d0" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 5" opacity="0.6"/>
+  <path d="M534,300 L560,160 L586,300 M543,251.0 L577,251.0 M551,204.8 L569,204.8 M543,251.0 L569,204.8 M577,251.0 L551,204.8" fill="none" stroke="#a7f3d0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M550.2,150.2 A14,14 0 0 1 550.2,169.8" fill="none" stroke="#a7f3d0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+  <path d="M569.8,150.2 A14,14 0 0 1 569.8,169.8" fill="none" stroke="#a7f3d0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+  <path d="M541.8,141.8 A26,26 0 0 1 541.8,178.2" fill="none" stroke="#a7f3d0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+  <path d="M578.2,141.8 A26,26 0 0 1 578.2,178.2" fill="none" stroke="#a7f3d0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+  <path d="M620,110 h110 a12,12 0 0 1 12,12 v44 a12,12 0 0 1 -12,12 h-80 l-18,18 v-18 h-12 a12,12 0 0 1 -12,-12 v-44 a12,12 0 0 1 12,-12 z" fill="#ffffff" stroke="#a7f3d0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.1"/>
+  <text x="683" y="133" text-anchor="middle" dominant-baseline="central" fill="#10b981" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="800">SMS</text>
+  <text x="683" y="155" text-anchor="middle" dominant-baseline="central" fill="#fff" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700">soil · temp</text>
+  <rect x="0" y="330" width="800" height="150" fill="url(#fadestm32solargs)"/>
+  <rect x="40" y="40" width="205" height="28" rx="14" fill="#10b981" fill-opacity="0.18" stroke="#10b981" stroke-opacity="0.55"/>
+  <circle cx="54" cy="54" r="3.5" fill="#a7f3d0"/>
+  <text x="64" y="54.5" dominant-baseline="central" fill="#a7f3d0" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4">STM32 · GSM · SOLAR</text>
+  <text x="400" y="368" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="27" font-weight="800" letter-spacing="-0.3">Solar GSM AgriSensor</text>
+  <rect x="225.8" y="394" width="58.0" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="254.8" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#a7f3d0" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">STM32</text>
+  <rect x="293.8" y="394" width="72.4" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="330.0" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#a7f3d0" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">SIM800L</text>
+  <rect x="376.2" y="394" width="101.2" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="426.8" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#a7f3d0" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">SMS reports</text>
+  <rect x="487.4" y="394" width="86.8" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="530.8" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#a7f3d0" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Low power</text>
+</svg>

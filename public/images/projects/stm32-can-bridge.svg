@@ -1,5 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
-  <rect width="100%" height="100%" fill="#7c3aed"/>
-  <text x="50%" y="42%" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="system-ui,sans-serif" font-size="18" font-weight="700">STM32 CAN Bridge</text>
-  <text x="50%" y="58%" text-anchor="middle" dominant-baseline="middle" fill="rgba(255,255,255,0.6)" font-family="system-ui,sans-serif" font-size="12">Replace with project screenshot or photo</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" role="img" aria-label="STM32 CAN Bridge">
+  <defs>
+    <linearGradient id="bgstm32canbrid" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14080a"/>
+      <stop offset="1" stop-color="#33141b"/>
+    </linearGradient>
+    <radialGradient id="glowstm32canbrid" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ef4444" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ef4444" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardstm32canbrid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="fadestm32canbrid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#33141b" stop-opacity="0"/>
+      <stop offset="1" stop-color="#33141b" stop-opacity="0.95"/>
+    </linearGradient>
+    <pattern id="dotsstm32canbrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="480" fill="url(#bgstm32canbrid)"/>
+  <rect width="800" height="480" fill="url(#dotsstm32canbrid)"/>
+  <circle cx="400" cy="200" r="260" fill="url(#glowstm32canbrid)" opacity="0.6"/>
+  <rect x="90" y="100" width="140" height="58" rx="12" fill="#0b1220" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="160" y="129" text-anchor="middle" dominant-baseline="central" fill="#fff" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="800">BMS</text>
+  <rect x="90" y="175" width="140" height="58" rx="12" fill="#0b1220" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="160" y="204" text-anchor="middle" dominant-baseline="central" fill="#fff" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="800">Head unit</text>
+  <rect x="90" y="250" width="140" height="58" rx="12" fill="#0b1220" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="160" y="279" text-anchor="middle" dominant-baseline="central" fill="#fff" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="800">Odometer</text>
+  <rect x="353.143" y="135" width="8" height="10" rx="1.5" fill="#cbd5e1" opacity="0.7"/>
+  <rect x="353.143" y="265" width="8" height="10" rx="1.5" fill="#cbd5e1" opacity="0.7"/>
+  <rect x="330" y="158.143" width="10" height="8" rx="1.5" fill="#cbd5e1" opacity="0.7"/>
+  <rect x="460" y="158.143" width="10" height="8" rx="1.5" fill="#cbd5e1" opacity="0.7"/>
+  <rect x="370.286" y="135" width="8" height="10" rx="1.5" fill="#cbd5e1" opacity="0.7"/>
+  <rect x="370.286" y="265" width="8" height="10" rx="1.5" fill="#cbd5e1" opacity="0.7"/>
+  <rect x="330" y="175.286" width="10" height="8" rx="1.5" fill="#cbd5e1" opacity="0.7"/>
+  <rect x="460" y="175.286" width="10" height="8" rx="1.5" fill="#cbd5e1" opacity="0.7"/>
+  <rect x="387.429" y="135" width="8" height="10" rx="1.5" fill="#cbd5e1" opacity="0.7"/>
+  <rect x="387.429" y="265" width="8" height="10" rx="1.5" fill="#cbd5e1" opacity="0.7"/>
+  <rect x="330" y="192.429" width="10" height="8" rx="1.5" fill="#cbd5e1" opacity="0.7"/>
+  <rect x="460" y="192.429" width="10" height="8" rx="1.5" fill="#cbd5e1" opacity="0.7"/>
+  <rect x="404.571" y="135" width="8" height="10" rx="1.5" fill="#cbd5e1" opacity="0.7"/>
+  <rect x="404.571" y="265" width="8" height="10" rx="1.5" fill="#cbd5e1" opacity="0.7"/>
+  <rect x="330" y="209.571" width="10" height="8" rx="1.5" fill="#cbd5e1" opacity="0.7"/>
+  <rect x="460" y="209.571" width="10" height="8" rx="1.5" fill="#cbd5e1" opacity="0.7"/>
+  <rect x="421.714" y="135" width="8" height="10" rx="1.5" fill="#cbd5e1" opacity="0.7"/>
+  <rect x="421.714" y="265" width="8" height="10" rx="1.5" fill="#cbd5e1" opacity="0.7"/>
+  <rect x="330" y="226.714" width="10" height="8" rx="1.5" fill="#cbd5e1" opacity="0.7"/>
+  <rect x="460" y="226.714" width="10" height="8" rx="1.5" fill="#cbd5e1" opacity="0.7"/>
+  <rect x="438.857" y="135" width="8" height="10" rx="1.5" fill="#cbd5e1" opacity="0.7"/>
+  <rect x="438.857" y="265" width="8" height="10" rx="1.5" fill="#cbd5e1" opacity="0.7"/>
+  <rect x="330" y="243.857" width="10" height="8" rx="1.5" fill="#cbd5e1" opacity="0.7"/>
+  <rect x="460" y="243.857" width="10" height="8" rx="1.5" fill="#cbd5e1" opacity="0.7"/>
+  <rect x="340" y="145" width="120" height="120" rx="10" fill="#0e1525" stroke="#ef4444" stroke-width="2"/>
+  <rect x="348" y="153" width="104" height="104" rx="6" fill="none" stroke="#ef4444" stroke-width="1" opacity="0.35"/>
+  <circle cx="358" cy="163" r="3.5" fill="#fecaca" opacity="0.5"/>
+  <text x="400" y="196" text-anchor="middle" dominant-baseline="central" fill="#fff" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="800" letter-spacing="1">STM32</text>
+  <text x="400" y="219" text-anchor="middle" dominant-baseline="central" fill="#fecaca" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="500">mask · map</text>
+  <line x1="250" y1="112" x2="250" y2="300" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/>
+  <line x1="262" y1="112" x2="262" y2="300" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/>
+  <line x1="230" y1="129" x2="262" y2="129" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+  <line x1="230" y1="204" x2="262" y2="204" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+  <line x1="230" y1="279" x2="262" y2="279" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+  <line x1="262" y1="205" x2="330" y2="205" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+  <text x="256" y="320" text-anchor="middle" dominant-baseline="central" fill="#94a3b8" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="600">CAN H / L</text>
+  <line x1="470" y1="205" x2="552.8" y2="205" stroke="#fecaca" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="560,205 551,200.05 551,209.95" fill="#fecaca"/>
+  <rect x="570" y="150" width="150" height="110" rx="12" fill="#050a14" stroke="#ffffff" stroke-width="1" stroke-opacity="0.15"/>
+  <text x="584" y="176" text-anchor="start" dominant-baseline="central" fill="#ef4444" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700">0x1A0</text>
+  <text x="706" y="176" text-anchor="end" dominant-baseline="central" fill="#e2e8f0" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="500">08 1F</text>
+  <text x="584" y="206" text-anchor="start" dominant-baseline="central" fill="#ef4444" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700">0x2C4</text>
+  <text x="706" y="206" text-anchor="end" dominant-baseline="central" fill="#e2e8f0" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="500">00 7A</text>
+  <text x="584" y="236" text-anchor="start" dominant-baseline="central" fill="#ef4444" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700">0x3E1</text>
+  <text x="706" y="236" text-anchor="end" dominant-baseline="central" fill="#e2e8f0" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="500">FF 02</text>
+  <rect x="0" y="330" width="800" height="150" fill="url(#fadestm32canbrid)"/>
+  <rect x="40" y="40" width="178" height="28" rx="14" fill="#ef4444" fill-opacity="0.18" stroke="#ef4444" stroke-opacity="0.55"/>
+  <circle cx="54" cy="54" r="3.5" fill="#fecaca"/>
+  <text x="64" y="54.5" dominant-baseline="central" fill="#fecaca" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4">AUTOMOTIVE · CAN</text>
+  <text x="400" y="368" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="27" font-weight="800" letter-spacing="-0.3">STM32 CAN Bridge</text>
+  <rect x="254.6" y="394" width="58.0" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="283.6" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#fecaca" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">STM32</text>
+  <rect x="322.6" y="394" width="72.4" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="358.8" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#fecaca" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">CAN bus</text>
+  <rect x="405.0" y="394" width="72.4" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="441.2" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#fecaca" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">OpenOCD</text>
+  <rect x="487.4" y="394" width="58.0" height="24" rx="12" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="516.4" y="406.5" text-anchor="middle" dominant-baseline="central" fill="#fecaca" font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">KiCad</text>
 </svg>

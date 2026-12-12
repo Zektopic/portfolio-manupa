@@ -2,8 +2,8 @@ export const educationData = [
   {
     institution: "University of Moratuwa",
     logo: "",
-    degree: "Bachelor of Science in IT - BSc. IT (UG), Information Technology",
-    duration: "Jun 2021 - Dec 2025",
+    degree: "Information Technology (BSc IT programme, not completed)",
+    duration: "2021 - 2025",
     activities: [
       "Rotaract - Member",
       "AIESEC - oGT Member",
