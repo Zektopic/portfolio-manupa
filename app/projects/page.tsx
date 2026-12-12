@@ -310,24 +310,11 @@ const FEATURED_LAYOUT: Record<FeaturedVariant, { card: string; frame: string; bo
   },
 };
 
-function FeaturedCard({
-  project,
-  variant,
-  reduced,
-  index,
-}: {
-  project: Project;
-  variant: FeaturedVariant;
-  reduced: boolean;
-  index: number;
-}) {
+function FeaturedCard({ project, variant }: { project: Project; variant: FeaturedVariant }) {
   const meta = AREAS[project.area];
   const l = FEATURED_LAYOUT[variant];
   return (
-    <motion.article
-      initial={reduced ? false : { opacity: 0, y: 28 }}
-      animate={reduced ? undefined : { opacity: 1, y: 0 }}
-      transition={{ duration: 0.6, delay: 0.25 + index * 0.08, ease: "easeOut" }}
+    <article
       className={`${cardShell} rounded-[28px] bg-white/80 shadow-[0_2px_4px_rgba(15,23,42,0.04),0_20px_48px_-24px_rgba(15,23,42,0.35)] hover:shadow-[0_4px_8px_rgba(15,23,42,0.06),0_32px_64px_-24px_rgba(15,23,42,0.45)] ${meta.ring} ${l.card}`}
     >
       <ProjectImage project={project} frame={l.frame} />
@@ -345,7 +332,7 @@ function FeaturedCard({
         <Skills skills={project.skills} max={variant === "hero" ? 6 : 4} />
         <ProjectLinks project={project} />
       </div>
-    </motion.article>
+    </article>
   );
 }
 
@@ -448,15 +435,6 @@ export default function ProjectsShowcase() {
     ...AREA_ORDER.map((a) => ({ key: a, label: AREAS[a].label, icon: AREAS[a].icon })),
   ];
 
-  const fadeIn = (delay: number) =>
-    reduced
-      ? {}
-      : {
-          initial: { opacity: 0, y: 16 },
-          animate: { opacity: 1, y: 0 },
-          transition: { duration: 0.6, delay, ease: "easeOut" as const },
-        };
-
   const clearFilters = () => {
     setFilter("all");
     setQuery("");
@@ -484,7 +462,7 @@ export default function ProjectsShowcase() {
         </motion.div>
 
         {/* Hero */}
-        <motion.header {...fadeIn(0.1)} className="mb-10 md:mb-14">
+        <header className="mb-10 md:mb-14">
           <span className="inline-flex items-center gap-2 rounded-full bg-white/70 px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-slate-600 ring-1 ring-white backdrop-blur-md">
             <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
             Projects
@@ -507,10 +485,10 @@ export default function ProjectsShowcase() {
               </div>
             ))}
           </dl>
-        </motion.header>
+        </header>
 
         {/* Filter bar */}
-        <motion.div {...fadeIn(0.2)} className="sticky top-3 z-40 mb-10 md:top-4">
+        <div className="sticky top-3 z-40 mb-10 md:top-4">
           <div className="flex flex-col gap-2 rounded-2xl bg-white/75 p-2 shadow-[0_8px_30px_-12px_rgba(15,23,42,0.25)] ring-1 ring-white/80 backdrop-blur-xl lg:flex-row lg:items-center">
             <div
               role="toolbar"
@@ -581,7 +559,7 @@ export default function ProjectsShowcase() {
               </button>
             </div>
           </div>
-        </motion.div>
+        </div>
 
         {browsing ? (
           <>
@@ -595,8 +573,6 @@ export default function ProjectsShowcase() {
                     <FeaturedCard
                       key={p.title}
                       project={p}
-                      index={i}
-                      reduced={reduced}
                       variant={i === 0 ? "hero" : i === 3 ? "wide" : "tile"}
                     />
                   ))}

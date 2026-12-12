@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
 import { ThemeProvider, createTheme } from "@mui/material/styles";
 import { IconButton, Popover, Box } from "@mui/material";
 import { Palette, Cloud, Cpu, Briefcase, Linkedin, Github, FileText, Link as LinkIcon, LayoutGrid, ArrowRight } from "lucide-react";
@@ -19,7 +19,6 @@ const colorPresets = [
 export default function LiquidGlassHero() {
   const [activeColor, setActiveColor] = useState(colorPresets[0]);
   const [anchorEl, setAnchorEl] = useState<HTMLButtonElement | null>(null);
-  const reduced = useReducedMotion() ?? false;
 
   const handleClick = (event: React.MouseEvent<HTMLButtonElement>) => {
     setAnchorEl(event.currentTarget);
@@ -114,7 +113,7 @@ export default function LiquidGlassHero() {
 
         {/* Main Content (Liquid Glass Panel) */}
         <motion.div
-          initial={reduced ? false : { opacity: 0, y: 24 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, ease: "easeOut" }}
           className="relative z-10 w-full max-w-5xl p-6 sm:p-10 md:p-20 mt-16 md:mt-0 rounded-[2rem] md:rounded-[3rem] border border-white/60 overflow-hidden"
@@ -131,7 +130,7 @@ export default function LiquidGlassHero() {
           <div className="text-center space-y-6 relative z-10 flex flex-col items-center">
             {/* Profile Avatar Placeholder */}
             <motion.div
-              initial={reduced ? false : { scale: 0.9, opacity: 0 }}
+              initial={false}
               animate={{ scale: 1, opacity: 1 }}
               transition={{ delay: 0.05, duration: 0.4 }}
               className="relative w-32 h-32 md:w-40 md:h-40 rounded-full border-4 border-white/60 shadow-xl overflow-hidden mb-2 bg-slate-200/50 backdrop-blur-sm flex items-center justify-center group"
@@ -146,7 +145,7 @@ export default function LiquidGlassHero() {
             </motion.div>
 
             <motion.div
-              initial={reduced ? false : { scale: 0.95, opacity: 0 }}
+              initial={false}
               animate={{ scale: 1, opacity: 1 }}
               transition={{ delay: 0.1, duration: 0.4 }}
               className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/50 bg-white/40 backdrop-blur-md text-sm font-medium text-slate-600 shadow-sm"
@@ -157,7 +156,7 @@ export default function LiquidGlassHero() {
 
             <motion.h1
               className="text-4xl sm:text-5xl md:text-7xl font-light tracking-tight text-slate-800 break-words max-w-full text-center"
-              initial={reduced ? false : { opacity: 0, y: 12 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.1, duration: 0.5 }}
             >
@@ -167,7 +166,7 @@ export default function LiquidGlassHero() {
             </motion.h1>
             <motion.p
               className="text-xl md:text-2xl font-semibold tracking-tight text-slate-800"
-              initial={reduced ? false : { opacity: 0, y: 12 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.15, duration: 0.5 }}
             >
@@ -175,7 +174,7 @@ export default function LiquidGlassHero() {
             </motion.p>
             <motion.p
               className="text-base md:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed"
-              initial={reduced ? false : { opacity: 0, y: 12 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2, duration: 0.5 }}
             >
@@ -186,7 +185,7 @@ export default function LiquidGlassHero() {
 
             {/* Primary calls to action */}
             <motion.div
-              initial={reduced ? false : { opacity: 0, y: 12 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.25, duration: 0.5 }}
               className="flex flex-wrap items-center justify-center gap-3 pt-2"
@@ -212,7 +211,7 @@ export default function LiquidGlassHero() {
 
             {/* Social Links Row */}
             <motion.div 
-               initial={reduced ? false : { opacity: 0, y: 12 }}
+               initial={false}
                animate={{ opacity: 1, y: 0 }}
                transition={{ delay: 0.3, duration: 0.5 }}
                className="flex items-center justify-center gap-4 mt-2"
