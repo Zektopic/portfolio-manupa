@@ -50,6 +50,13 @@
   "overrides": {
     "@typescript-eslint/typescript-estree": {
       "minimatch": "^11.0.12"
+    },
+    "semver": "^7.8.6"
+  },
+  "pnpm": {
+    "overrides": {
+      "semver": "^7.8.6",
+      "@typescript-eslint/typescript-estree>minimatch": "^11.0.12"
     }
   }
 }
